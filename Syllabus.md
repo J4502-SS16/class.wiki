@@ -40,8 +40,8 @@ Class participation is **required** in this course. You are expected to give **c
 |13|2|Lab: Styling|
 |14|1|Presentations (1st Draft)|
 |14|2|Presentations (1st Draft)|
-|15|Dec. 7|Lab: One-on-one feedback|
-|15|Dec. 9|Lab: work day|
+|15|1|Lab: One-on-one feedback|
+|15|2|Lab: work day|
 |Finals|tbd|Final presentations!|
 
 
