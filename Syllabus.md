@@ -1,0 +1,85 @@
+## Welcome to J4502 (Tuesday/Thursday)! 
+
+If you're looking for the Monday/Wednesday section, please [go here](#)
+
+***
+
+### Feedback
+
+Class participation is **required** in this course. You are expected to give **constructive** design feedback to your peers.
+
+### Course schedule
+
+|Week|--Day--|Topic|
+|---|---|---|
+|1|1|Lecture: Intro to course, review syllabus and go over course expectations.|
+|1|2|Lecture: Websites 101|
+|2|1|Lecture: User-centered design, who we build for and why.|
+|2|2|Lecture: UCD Part 2|
+|3|1|TBD|
+|3|2|Lab: Usability assignment|
+|4|1|Lab: Usability assignment|
+|4|2|Lab: User testing assignment|
+|5|1|Introduce semester project options + expectations.|
+|5|2|No class. Work on creative brief.|
+|6|1|Lecture: Intro to Prototyping|
+|6|2|Lecture: Mobile design best practices|
+|7|1|Lab: Prototyping work day|
+|7|2|Lab: Prototyping critiques|
+|8|1|Lecture: Storyboards|
+|8|2|Lab: Storyboards work day|
+|9|1|Lab: Sketches work day. Introduce A8.|
+|9|2|Lab: Mockup work day.|
+|10|1|No class. Emily sick. :mask: |
+|10|2|Lecture: Intro to website structure|
+|11|1|Lecture: Git and Github |
+|11|2|Lecture: Introduce A10|
+|12|1|No class. [#ConcernedStudent1950](https://twitter.com/hashtag/ConcernedStudent1950)|
+|12|2|Lecture: CSS|
+|13|1|Lecture: Local server, Github Pages & A11|
+|13|2|Lab: Styling|
+|14|1|Presentations (1st Draft)|
+|14|2|Presentations (1st Draft)|
+|15|Dec. 7|Lab: One-on-one feedback|
+|15|Dec. 9|Lab: work day|
+|Finals|tbd|Final presentations!|
+
+
+### Milestones and due dates
+
+|--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
+|--------|--------------------------------------|------|
+|Aug. 26|[Slack and Github](https://github.com/j4502/stewart/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
+|Sept. 2|[UX](https://github.com/j4502/stewart/wiki/Assignment-%232:-UCD-examples)|20|
+|Sept. 15|[User testing](https://github.com/j4502/stewart/wiki/Assignment-%233:-User-Testing)|20|
+|Sept. 25|Met with group and created #Group-Channel|20|
+|Oct. 1|[Creative brief](https://github.com/j4502/stewart/wiki/Assignment-%234:-Creative-Brief-and-Style-Guide)|100|
+|Oct. 09|[Information Hierarchy](https://github.com/j4502/stewart/wiki/Assignment-%235:-Site-Flow-&-Information-Architecture)|20|
+|Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
+|Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
+|Oct. 23|[Storyboards/Mockups](https://github.com/j4502/stewart/wiki/Assignment-%238:-Final-Storyboards-(Mockups)) (finals)|100|
+|Nov. 1|[index.html with body copy](https://github.com/j4502/stewart/wiki/Assignment-%239:-index.html)|40|
+|Nov. 9|[Clean-up HTML, Feedback and Second Page](https://github.com/j4502/stewart/wiki/A10)|100|
+|Nov. 19|[Basic styling (grid, typography)](https://github.com/j4502/stewart/wiki/A11)|40|
+|Nov. 30|Critiques (first class)|40|
+|Dec. 2|Critiques (second class)|n/a|
+|Dec. 4|[Styling (colors, links, theme)](https://github.com/j4502/stewart/wiki/A12)|80|
+
+### Grade breakdown
+
+|Task|Points|% of Grade|
+|--------|--------------------------------------|------|
+|Assignments|660|44%|
+|Feedback check-in|60|4%|
+|Group evaluations|80|5.33̅%|
+|Class participation and attendance|200|13.33̅%|
+|Final project|500|33.33̅%|
+|Total points available|1,500|100%|
+
+#### Attendance
+Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
+
+Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
+
+#### Extra credit
+This course will have two, small extra credit assignments. I'm still determining what that will be. I'll keep you posted and will notify the entire class when it's decided.
