@@ -29,7 +29,7 @@ Here's a sample test plan for a [registration](http://info.usertesting.com/OnDem
 - Is the information on this page helpful? Is there something missing that would be nice to have?
 
 ### Part 3: Send test plan for approval
-Once you've written your test plan, DM the plan to me on Slack. I'll send you feedback, if necessary. Once you've gotten the :+1: you can move onto Part 4.
+Once you've written your test plan, DM the plan to your course instructor on Slack. We'll send you feedback, if necessary. Once you've gotten the :+1: you can move onto Part 4.
 
 _Why approval? You'll notice feedback is incorporated into every assignment. Having someone else proofread the test plan can catch typos and unclear tasks._
 
