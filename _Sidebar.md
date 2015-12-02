@@ -17,5 +17,5 @@
 
 ***
 
-* [Syllabus](https://github.com/j4502/stewart/wiki/Syllabus)
-* [Due Dates](https://github.com/j4502/stewart/wiki/Syllabus#milestones-and-due-dates)
+* [Syllabus](#)
+* [Due Dates](#)
