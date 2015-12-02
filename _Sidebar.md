@@ -17,5 +17,5 @@
 
 ***
 
-* [Syllabus](#)
+* [Syllabus](https://github.com/J4502-SS16/class/wiki/Syllabus)
 * [Due Dates](#)
