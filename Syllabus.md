@@ -9,7 +9,7 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Course schedule
 
-|Week|Week Of|Topic|
+|Week|--Week Of--|Topic|
 |---|---|---|
 |1|Jan. 19/20|Lecture: Intro to course, review syllabus and go over course expectations.|
 |1|Jan. 21/26|Lecture: Websites 101|
@@ -20,10 +20,10 @@ Class participation is **required** in this course. You are expected to give **c
 |4|Feb. 10/11|Lab: User testing assignment|
 |5|Feb. 15/16|Introduce semester project options + expectations.|
 |5|Feb. 17/18|Workday: Work on creative brief.|
-|6|1|Lecture: Intro to Prototyping|
-|6|2|Lecture: Mobile design best practices|
-|7|1|Lab: Prototyping work day|
-|7|2|Lab: Prototyping critiques|
+|6|Feb. 22/23|Lecture: Intro to Prototyping|
+|6|Feb. 24/25|Lecture: Mobile design best practices|
+|7|Feb. 29/March 1|Lab: Prototyping work day|
+|7|March 2/3|Lab: Prototyping critiques|
 |8|1|Lecture: Storyboards|
 |8|2|Lab: Storyboards work day|
 |9|1|Lab: Sketches work day. Introduce A8.|
@@ -51,8 +51,8 @@ Class participation is **required** in this course. You are expected to give **c
 |Jan. 28|[UX](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-UCD-examples)|20|
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
 |Feb. 11|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|20|
-|Feb. 16|[Met with group and created #Group-Channel]|20|
-|Oct. 1|[Creative brief](https://github.com/j4502/stewart/wiki/Assignment-%234:-Creative-Brief-and-Style-Guide)|100|
+|Feb. 19|[Met with group and created #Group-Channel]|20|
+|March 3|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Creative-Brief-and-Style-Guide)|100|
 |Oct. 09|[Information Hierarchy](https://github.com/j4502/stewart/wiki/Assignment-%235:-Site-Flow-&-Information-Architecture)|20|
 |Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
 |Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
