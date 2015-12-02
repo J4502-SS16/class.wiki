@@ -24,22 +24,23 @@ Class participation is **required** in this course. You are expected to give **c
 |6|Feb. 24/25|Lecture: Mobile design best practices|
 |7|Feb. 29/March 1|Lab: Prototyping work day|
 |7|March 2/3|Lab: Prototyping critiques|
-|8|1|Lecture: Storyboards|
-|8|2|Lab: Storyboards work day|
-|9|1|Lab: Sketches work day. Introduce A8.|
-|9|2|Lab: Mockup work day.|
-|10|1|No class. Emily sick. :mask: |
-|10|2|Lecture: Intro to website structure|
-|11|1|Lecture: Git and Github |
-|11|2|Lecture: Introduce A10|
-|12|1|No class. [#ConcernedStudent1950](https://twitter.com/hashtag/ConcernedStudent1950)|
-|12|2|Lecture: CSS|
-|13|1|Lecture: Local server, Github Pages & A11|
-|13|2|Lab: Styling|
-|14|1|Presentations (1st Draft)|
-|14|2|Presentations (1st Draft)|
-|15|1|Lab: One-on-one feedback|
-|15|2|Lab: work day|
+|8|March 7/8|Lecture: Storyboards|
+|8|March 9/10|Lab: Storyboards work day|
+|9|March 14/15|Lab: Sketches work day. Introduce A8.|
+|9|March 16/17|Lab: Mockup work day.|
+|10|March 21/22|No class. Emily sick. :mask: |
+|10|March 23/24|Lecture: Intro to website structure|
+|xx|March 28-31|Spring Break! No class. Throw a party.:surfer:|
+|11|April 4/5|Lecture: Git and Github |
+|11|April 6/7|Lecture: Introduce A10|
+|12|April 11/12|No class. [#ConcernedStudent1950](https://twitter.com/hashtag/ConcernedStudent1950)|
+|12|April 13/14|Lecture: CSS|
+|13|April 18/19|Lecture: Local server, Github Pages & A11|
+|13|April 20/21|Lab: Styling|
+|14|April 25/26|Presentations (1st Draft)|
+|14|April 27/28|Presentations (1st Draft)|
+|15|May 2/3|Lab: One-on-one feedback|
+|15|May 4/5|Lab: work day|
 |Finals|tbd|Final presentations!|
 
 
@@ -52,8 +53,8 @@ Class participation is **required** in this course. You are expected to give **c
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
 |Feb. 11|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|20|
 |Feb. 19|[Met with group and created #Group-Channel]|20|
-|March 3|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Creative-Brief-and-Style-Guide)|100|
-|Oct. 09|[Information Hierarchy](https://github.com/j4502/stewart/wiki/Assignment-%235:-Site-Flow-&-Information-Architecture)|20|
+|March 3|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
+|March 10|[Information Hierarchy](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Site-Flow-&-Information-Architecture)|20|
 |Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
 |Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
 |Oct. 23|[Storyboards/Mockups](https://github.com/j4502/stewart/wiki/Assignment-%238:-Final-Storyboards-(Mockups)) (finals)|100|
