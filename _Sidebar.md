@@ -18,4 +18,4 @@
 ***
 
 * [Syllabus](https://github.com/J4502-SS16/class/wiki/Syllabus)
-* [Due Dates](#)
+* [Milestones and Due Dates](https://github.com/J4502-SS16/class/wiki/Syllabus#milestones-and-due-dates)
