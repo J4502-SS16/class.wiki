@@ -10,18 +10,17 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Course schedule
 
-|Week|--Day--|Topic|
+|Week|Week Of|Topic|
 |---|---|---|
-|1|1|Lecture: Intro to course, review syllabus and go over course expectations.|
-|1|2|Lecture: Websites 101|
-|2|1|Lecture: User-centered design, who we build for and why.|
-|2|2|Lecture: UCD Part 2|
-|3|1|TBD|
-|3|2|Lab: Usability assignment|
-|4|1|Lab: Usability assignment|
-|4|2|Lab: User testing assignment|
-|5|1|Introduce semester project options + expectations.|
-|5|2|No class. Work on creative brief.|
+|1|Jan. 19/20|Lecture: Intro to course, review syllabus and go over course expectations.|
+|1|Jan. 21/26|Lecture: Websites 101|
+|2|Jan. 25/27|Lecture: User-centered design, who we build for and why.|
+|3|Feb. 1/2|Github and Atom|
+|3|Feb. 3/4|Build your first web page!|
+|4|Feb. 8/9|Usability|
+|4|Feb. 10/11|Lab: User testing assignment|
+|5|Feb. 15/16|Introduce semester project options + expectations.|
+|5|Feb. 17/18|Workday: Work on creative brief.|
 |6|1|Lecture: Intro to Prototyping|
 |6|2|Lecture: Mobile design best practices|
 |7|1|Lab: Prototyping work day|
@@ -51,9 +50,9 @@ Class participation is **required** in this course. You are expected to give **c
 |--------|--------------------------------------|------|
 |Jan. 21|[Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
 |Jan. 28|[UX](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-UCD-examples)|20|
-|Feb. 11|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-User-Testing)|20|
-|Only|made changes up until|Feb. 11|
-|Sept. 25|Met with group and created #Group-Channel|20|
+|Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
+|Feb. 11|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|20|
+|Feb. 16|[Met with group and created #Group-Channel]|20|
 |Oct. 1|[Creative brief](https://github.com/j4502/stewart/wiki/Assignment-%234:-Creative-Brief-and-Style-Guide)|100|
 |Oct. 09|[Information Hierarchy](https://github.com/j4502/stewart/wiki/Assignment-%235:-Site-Flow-&-Information-Architecture)|20|
 |Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
