@@ -1,6 +1,5 @@
-## Welcome to J4502 (Tuesday/Thursday)! 
+## Welcome to J4502!
 
-If you're looking for the Monday/Wednesday section, please [go here](#)
 
 ***
 
