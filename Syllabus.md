@@ -30,7 +30,7 @@ Class participation is **required** in this course. You are expected to give **c
 |9|March 16/17|Lab: Mockup work day.|
 |10|March 21/22|No class. Emily sick. :mask: |
 |10|March 23/24|Lecture: Intro to website structure|
-|xx|March 28-31|Spring Break! No class. Throw a party.:surfer:|
+|Break|March 28-31|Spring Break! No class. Throw a party.:surfer:|
 |11|April 4/5|Lecture: Git and Github |
 |11|April 6/7|Lecture: Introduce A10|
 |12|April 11/12|No class. [#ConcernedStudent1950](https://twitter.com/hashtag/ConcernedStudent1950)|
