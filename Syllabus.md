@@ -52,7 +52,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Jan. 28|[UX](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-UCD-examples)|20|
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
 |Feb. 11|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|20|
-|Feb. 19|[Met with group and created #Group-Channel]|20|
+|Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Meet-with-group,-create-channel)|20|
 |March 3|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
 |March 10|[Information Hierarchy](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Site-Flow-&-Information-Architecture)|20|
 |Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
