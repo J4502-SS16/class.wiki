@@ -22,13 +22,3 @@ _Why set this? So you have it on the calendar and won't schedule over it_
 ### Part 4: Invite us to your channel. 
 Invite Elizabeth and Rob to your channel and @ us on Slack when you do. 
 
-### Part 5: Summarize your findings
-Reflect on what you've learned from the videos and address these questions.
-- What works about the site?
-- What doesn't work on the site?
-- How would you speculate fixing the problem(s)?
-- Did anything surprise you?
-
-Send this summary + the links to the user testing videos to us via DM on Slack.
-
-If you have any questions at all, feel free to ask. :+1: 
