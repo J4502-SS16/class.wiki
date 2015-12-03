@@ -1,11 +1,11 @@
 ### Assignments
 
 * [A1: Join Slack and GitHub](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)
-* [A2](#)
-* [A3](#)
-* [A4](#)
-* [A5](#)
-* [A6](#)
+* [A2: Your first website](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-Build-Your-First-Website)
+* [A3: User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-User-Testing)
+* [A4: Meet with group, create group channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)
+* [A5: Creative brief and style guide](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Creative-Brief-and-Style-Guide)
+* [A6: Site Flow and Information Architecture](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Site-Flow-&-Information-Architecture)
 * [A7](#)
 * [A8](#)
 * [A9](#)
