@@ -26,9 +26,9 @@ Class participation is **required** in this course. You are expected to give **c
 |7|March 2/3|Lab: Prototyping critiques|
 |8|March 7/8|Lecture: Storyboards|
 |8|March 9/10|Lab: Storyboards work day|
-|9|March 14/15|Lab: Sketches work day. Introduce A8.|
-|9|March 16/17|Lab: Mockup work day.|
-|10|March 21/22|No class. Emily sick. :mask: |
+|9|March 15/16|Lab: Sketches work day. Introduce A8.|
+|9|March 17/18|Lab: Mockup work day.|
+|10|March 21/22|xxxxxx|
 |10|March 23/24|Lecture: Intro to website structure|
 |Break|March 28-31|Spring Break! No class. Throw a party.:surfer:|
 |11|April 4/5|Lecture: Git and Github |
@@ -49,15 +49,14 @@ Class participation is **required** in this course. You are expected to give **c
 |--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
 |Jan. 21|[Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
-|Jan. 28|[UX](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-UCD-examples)|20|
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
 |Feb. 11|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|20|
 |Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Meet-with-group,-create-channel)|20|
-|March 3|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
-|March 10|[Information Hierarchy](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Site-Flow-&-Information-Architecture)|20|
-|Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
-|Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
-|Oct. 23|[Storyboards/Mockups](https://github.com/j4502/stewart/wiki/Assignment-%238:-Final-Storyboards-(Mockups)) (finals)|100|
+|Feb. 22|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
+|Feb. 26|[Information Hierarchy](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Site-Flow-&-Information-Architecture)|20|
+|March 3|[Final Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
+|March 11|[Storyboards (roughs)](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs)|20|
+|March 19|[Storyboards and Mockups (final)](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Storyboards-and-Mockups-(Final))|100|
 |Nov. 1|[index.html with body copy](https://github.com/j4502/stewart/wiki/Assignment-%239:-index.html)|40|
 |Nov. 9|[Clean-up HTML, Feedback and Second Page](https://github.com/j4502/stewart/wiki/A10)|100|
 |Nov. 19|[Basic styling (grid, typography)](https://github.com/j4502/stewart/wiki/A11)|40|
