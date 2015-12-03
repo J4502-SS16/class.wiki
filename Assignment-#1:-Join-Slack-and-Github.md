@@ -4,6 +4,10 @@ This will be the easiest 20 points of the semester. Slack, Github and Atom are i
 ### Due Date
 This will be due by 11:59 p.m. on Thursday, Jan. 21. If you get stuck at any part, please reach out.
 
+### Points possible 
+
+20
+
 ### Part 1: Github
 
 1. Make a [Github](https://github.com/join) account\*
