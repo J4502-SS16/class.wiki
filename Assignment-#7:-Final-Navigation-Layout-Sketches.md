@@ -34,14 +34,7 @@ Properly name your file:
 Points will be deducted for sloppy naming.
 
 ### Step 4: Upload the PDF to Slack and mention us
-Upload your final PDF to Slack. @emily and @rob to make sure we give you the :+1:
-
-
-**Due:** 11:59 p.m. Friday, Oct. 16
-
-**Points possible:** 40
-
-***
+Upload your final PDF to Slack. @ us to make sure we give you the :+1:
 
 **Resources**
 - [Mobile Nav Examples](https://vimeo.com/142422402)
