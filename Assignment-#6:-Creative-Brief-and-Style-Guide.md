@@ -3,7 +3,7 @@
 This assignment will lay the foundation for your team's final project. While small tweaks are okay, it's important to use your creative brief as a reference point. Why? This helps your team avoid scope creep, feature bloat and panic at the end of the semester.
 
 ## Due date
-This assignment is due by 11:59 p.m. on March 3, 2016.
+This assignment is due by 11:59 p.m. on Feb. 23, 2016.
 
 ## Directions
 - Create *one* creative brief and style guide per team.
