@@ -36,6 +36,6 @@ Points will be deducted for sloppy naming.
 Upload your final PDF to Slack. @ the two of us to make sure we give you the :+1:
 
 
-**Due:** 11:59 p.m. Thursday, March 10
+**Due:** 11:59 p.m. Friday, Feb. 26
 
 **Points possible:** 20
