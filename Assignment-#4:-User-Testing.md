@@ -8,6 +8,10 @@ Throughout the semester, you'll be developing these skills. Applying this mental
 
 This is due by 11:59 p.m. on Thursday, Feb. 11, 2015.
 
+### Points possible 
+
+20 
+
 ### Part 1: Pick a website
 
 Choose a website that you really admire. Ensure that the website works on an iOS or Android phone. (_Don't have access to a smartphone? No problem, just let me know and we'll figure it out_.)
