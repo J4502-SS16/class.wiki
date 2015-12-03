@@ -6,6 +6,10 @@ This is an easy set of points, with only two steps.
 
 This is due by 11:59 p.m. on Friday, Feb. 19, 2015.
 
+### Points possible 
+
+20
+
 ### Part 1: Meet with your group, in person or on a hangout
 
 Pretty simple -- meet with people, get to know one another. If you're having trouble with scheduling a time to get together, I would recommend [using Doodle](http://doodle.com) to pick a time. 
