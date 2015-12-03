@@ -6,6 +6,10 @@ This assignment will teach you how to clone items from a repository, use a text 
 
 This is due by 11:59 p.m. on Thursday, Feb. 4, 2015.
 
+### Points possible
+
+20
+
 ### You must include: 
 * your name and contact information (email address is enough, but feel free to add social media) 
 * a joke. Yes, a joke. Keep it clean. 
