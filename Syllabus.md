@@ -26,16 +26,16 @@ Class participation is **required** in this course. You are expected to give **c
 |7|March 2/3|Lab: Prototyping critiques|
 |8|March 7/8|Lecture: Storyboards|
 |8|March 9/10|Lab: Storyboards work day|
-|9|March 15/16|Lab: Sketches work day. Introduce A8.|
+|9|March 15/16|Lab: Sketches work day. Introduce A9.|
 |9|March 17/18|Lab: Mockup work day.|
 |10|March 21/22|xxxxxx|
 |10|March 23/24|Lecture: Intro to website structure|
 |Break|March 28-31|Spring Break! No class. Throw a party.:surfer:|
 |11|April 4/5|Lecture: Git and Github |
 |11|April 6/7|Lecture: Introduce A10|
-|12|April 11/12|No class. [#ConcernedStudent1950](https://twitter.com/hashtag/ConcernedStudent1950)|
+|12|April 11/12|###|
 |12|April 13/14|Lecture: CSS|
-|13|April 18/19|Lecture: Local server, Github Pages & A11|
+|13|April 18/19|Lecture: Local server, Github Pages & ###|
 |13|April 20/21|Lab: Styling|
 |14|April 25/26|Presentations (1st Draft)|
 |14|April 27/28|Presentations (1st Draft)|
