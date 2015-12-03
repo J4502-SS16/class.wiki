@@ -6,7 +6,7 @@
 * [A4: Meet with group, create group channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)
 * [A5: Creative brief and style guide](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Creative-Brief-and-Style-Guide)
 * [A6: Site Flow and Information Architecture](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Site-Flow-&-Information-Architecture)
-* [A7](#)
+* [A7: Final Navigation Layout Sketches](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Final-Navigation-Layout-Sketches)
 * [A8](#)
 * [A9](#)
 * [A10](#)
