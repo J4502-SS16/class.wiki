@@ -1,6 +1,6 @@
 ### Assignments
 
-* [A1](#)
+* [A1: Join Slack and GitHub](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)
 * [A2](#)
 * [A3](#)
 * [A4](#)
