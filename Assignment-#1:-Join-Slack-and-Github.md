@@ -6,7 +6,7 @@ This will be due by 11:59 p.m. on Thursday, Jan. 21. If you get stuck at any par
 
 ### Points possible 
 
-20
+100
 
 ### Part 1: Github
 
