@@ -16,36 +16,36 @@ Class participation is **required** in this course. You are expected to give **c
 |2|Jan. 25/27|Introduction to HTML||
 |3|Feb. 1/2|Github and Atom||
 |3|Feb. 3/4|Build your first web page!|index.html|
-|4|Feb. 8/9|CSS|
-|4|Feb. 10/11|Build your first styled web page!|
-|5|Feb. 15/16|Introduce semester project options + expectations. Begin usability module.|
-|5|Feb. 17/18|Usability|
-|6|Feb. 22/23|Present usability test results|
-|6|Feb. 24/25|Typography|
-|7|Feb. 29/March 1|Type and grids|
-|7|March 2/3|Color, contrast, balance. Storyboarding assignments due.|
-|8|March 7/8|HTML5|
-|8|March 9/10|Workday for first drafts|
-|9|March 15/16|Present first drafts|
-|9|March 17/18|Browser testing|
-|10|March 21/22|CSS3|
-|10|March 23/24|CSS3|
+|4|Feb. 8/9|CSS||
+|4|Feb. 10/11|Build your first styled web page!|index2.html|
+|5|Feb. 15/16|Introduce semester project options + expectations. Begin usability module.||
+|5|Feb. 17/18|Usability||
+|6|Feb. 22/23|Present usability test results|Usability test presentation|
+|6|Feb. 24/25|Typography||
+|7|Feb. 29/March 1|Type and grids|Creative Brief|
+|7|March 2/3|Color, contrast, balance.|Storyboards and mockups|
+|8|March 7/8|HTML5||
+|8|March 9/10|Workday for first drafts||
+|9|March 15/16|Present first drafts|First drafts|
+|9|March 17/18|Browser testing||
+|10|March 21/22|CSS3||
+|10|March 23/24|CSS3||
 |Break|March 28-31|Spring Break! No class. Throw a party.:surfer:|
-|11|April 4/5|JavaScript|
-|11|April 6/7|jQuery|
-|12|April 11/12|Responsive design/media queries|
-|12|April 13/14|Responsive design/media queries|
-|13|April 18/19|Second drafts due|
-|13|April 20/21|Finish second drafts. Feedback|
-|14|April 25/26|Data visualization and graphing|
-|14|April 27/28|Data visualization and mapping|
-|15|May 2/3|Final questions and wrapups|
-|15|May 4/5|Final questions and wrapups|
-|Finals|tbd|Final presentations!|
+|11|April 4/5|JavaScript||
+|11|April 6/7|jQuery||
+|12|April 11/12|Responsive design/media queries||
+|12|April 13/14|Responsive design/media queries||
+|13|April 18/19|Present second drafts|Second drafts|
+|13|April 20/21|Finish second drafts.|Group feedback|
+|14|April 25/26|Data visualization and graphing||
+|14|April 27/28|Data visualization and mapping||
+|15|May 2/3|Final questions and wrapups||
+|15|May 4/5|Final questions and wrapups||
+|Finals|tbd|Final presentations!|Final assignment|
 
 ### Milestones and due dates
 
-|--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
+|--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
 |Jan. 21|[Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
