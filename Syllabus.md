@@ -9,13 +9,13 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Course schedule
 
-|Week|--Week Of--|Topic|
-|---|---|---|
-|1|Jan. 19/20|Lecture: Intro to course, review syllabus and go over course expectations.|
-|1|Jan. 21/26|Lecture: Web standards|
-|2|Jan. 25/27|Introduction to HTML|
-|3|Feb. 1/2|Github and Atom|
-|3|Feb. 3/4|Build your first web page!|
+|Week|--Week Of--|Topic|Due|
+|---|---|---|---|
+|1|Jan. 19/20|Lecture: Intro to course, review syllabus and go over course expectations.||
+|1|Jan. 21/26|Lecture: Web standards||
+|2|Jan. 25/27|Introduction to HTML||
+|3|Feb. 1/2|Github and Atom||
+|3|Feb. 3/4|Build your first web page!|index.html|
 |4|Feb. 8/9|CSS|
 |4|Feb. 10/11|Build your first styled web page!|
 |5|Feb. 15/16|Introduce semester project options + expectations. Begin usability module.|
