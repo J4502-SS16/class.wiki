@@ -36,6 +36,8 @@ After they're done with the tasks, go through your notes and see if anything nee
  
 ### Turn this in: 
 
+**Note:** [This file is what you'll turn in.](https://missouri.box.com/s/4tt4xqqho1q7hnru9zvomxcncvwktori) As you go through the steps below, you'll see that there's a spot for almost everything in that file. So fill that out and you're ok. 
+
 1. A short description of the site (including a url, of course). Tell me why you chose it and how you guess most people use it. **5 POINTS**
 
 2. Your tasks/scenarios: The same for each participant. **10 POINTS**
@@ -53,4 +55,3 @@ This includes:
 5. A report, in the form of a letter to be given to the organization, written conversationally and in a way that will not provoke defensiveness. Make it clear you didn't choose their site because it had problems, but because ___________ (whatever made you choose it). Summarize what you asked users to do and what you found. Use screenshots to illustrate your points. **25 POINTS**
  
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
- 
