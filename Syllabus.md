@@ -11,16 +11,16 @@ Class participation is **required** in this course. You are expected to give **c
 
 |Week|--Week Of--|Topic|Due|
 |---|---|---|---|
-|1|Jan. 19/20|Lecture: Intro to course, review syllabus and go over course expectations.||
+|1|Jan. 19/20|Lecture: Intro to course, review syllabus and go over course expectations.|[Join Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
 |1|Jan. 21/26|Lecture: Web standards||
 |2|Jan. 25/27|Introduction to HTML||
 |3|Feb. 1/2|Github and Atom||
-|3|Feb. 3/4|Build your first web page!|index.html|
+|3|Feb. 3/4|Build your first web page!|[First site](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-Build-Your-First-Website)|
 |4|Feb. 8/9|CSS||
-|4|Feb. 10/11|Build your first styled web page!|index2.html|
+|4|Feb. 10/11|Build your first styled web page!|[Styled site](https://github.com/J4502-SS16/class/wiki/Assignment-3:-Your-first-styled-website)|
 |5|Feb. 15/16|Introduce semester project options + expectations. Begin usability module.||
 |5|Feb. 17/18|Usability||
-|6|Feb. 22/23|Present usability test results|Usability test presentation|
+|6|Feb. 22/23|Present usability test results|[Usability test presentation](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Usability-Study)|
 |6|Feb. 24/25|Typography||
 |7|Feb. 29/March 1|Type and grids|Creative Brief|
 |7|March 2/3|Color, contrast, balance.|Storyboards and mockups|
