@@ -67,12 +67,13 @@ Class participation is **required** in this course. You are expected to give **c
 
 |Task|Points|% of Grade|
 |--------|--------------------------------------|------|
-|Assignments|660|44%|
-|Feedback check-in|60|4%|
-|Group evaluations|80|5.33̅%|
-|Class participation and attendance|200|13.33̅%|
-|Final project|500|33.33̅%|
-|Total points available|1,500|100%|
+|Small assignments|250|25%|
+|Usability test|150|15%|
+|Website drafts|200|20%|
+|Class participation and attendance|100|10%|
+|Final project (group grade)|150|15%|
+|Final project (individual grade)|150|15%|
+|Total points available|1,000|100%|
 
 #### Attendance
 Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
