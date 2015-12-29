@@ -1,5 +1,3 @@
-# Class Resources List
-
 Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated. 
 
 ## Great Style Guides or Brand Guidelines
