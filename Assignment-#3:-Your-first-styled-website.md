@@ -50,6 +50,8 @@ Code validates — XHTML and CSS (5 points)
 
 ###Turning it in
 
-Send your link from Github Pages to your section instructor via DM on Slack. **Note:** Assignments not turned in by deadline will drop a letter grade for each day late. 
+Send your link from Github Pages to your section instructor via DM on Slack. 
+
+**Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
 If you have any questions at all, feel free to ask. :+1: 
