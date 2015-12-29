@@ -49,9 +49,9 @@ Class participation is **required** in this course. You are expected to give **c
 |--------|--------------------------------------|------|
 |Jan. 21|[Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
-|Feb. 11|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|20|
-|Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Meet-with-group,-create-channel)|20|
-|Feb. 22|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
+|Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|20|
+|Feb. 22|[Usability study](|Feb. 22|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
+|Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
 |Feb. 26|[Information Hierarchy](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Site-Flow-&-Information-Architecture)|20|
 |March 3|[Final Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
 |March 11|[Storyboards (roughs)](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs)|20|
