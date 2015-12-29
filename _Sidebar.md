@@ -6,7 +6,7 @@
 * [A4: Meet with group, create group channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)
 * [A5: Usability study](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)
 * [A6: Creative Brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)
-* [A7: Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/A7:-Storyboards-and-Mockups)
+* [A7: Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Storyboards-and-Mockups)
 * [A8: First Drafts](https://github.com/J4502-SS16/class/wiki/A8:-First-Drafts)
 * [A9: Second Drafts](https://github.com/J4502-SS16/class/wiki/A9:-Second-Drafts)
 * [A10: Second Draft Critiques]()
