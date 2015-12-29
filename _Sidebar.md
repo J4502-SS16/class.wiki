@@ -5,6 +5,7 @@
 * [A3: Your first styled website](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Your-first-styled-website)
 * [A4: Meet with group, create group channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)
 * [A5: Usability study](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)
+* [A6: Creative Brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)
 
 
 * [Extra credit assignment](#)
@@ -14,4 +15,5 @@
 ### Resources
 * [Syllabus](https://github.com/J4502-SS16/class/wiki/Syllabus)
 * [Milestones and Due Dates](https://github.com/J4502-SS16/class/wiki/Syllabus#milestones-and-due-dates)
+* [Class resources list](https://github.com/J4502-SS16/class/wiki/Class-Resources-List)
 * [Local dev server](https://github.com/j4502/stewart/wiki/Development-Workflow/_edit)
