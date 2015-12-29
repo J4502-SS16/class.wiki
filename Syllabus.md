@@ -50,7 +50,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Jan. 21|[Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|20|
 |Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|20|
-|Feb. 22|[Usability study](|Feb. 22|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
+|Feb. 22|[Usability study(https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
 |Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
 |March 4|[Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/A7:-Storyboards-and-Mockups)|105|
 |March 15|[First Drafts](https://github.com/J4502-SS16/class/wiki/A8:-First-Drafts)|100|
