@@ -23,7 +23,7 @@ Class participation is **required** in this course. You are expected to give **c
 |6|Feb. 22/23|Present usability test results|[Usability study presentation](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)|
 |6|Feb. 24/25|Typography||
 |7|Feb. 29/March 1|Type and grids|[Creative Brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
-|7|March 2/3|Color, contrast, balance.|Storyboards and mockups|
+|7|March 2/3|Color, contrast, balance.|[Storyboards and mockups](https://github.com/J4502-SS16/class/wiki/A7:-Storyboards-and-Mockups)|
 |8|March 7/8|HTML5||
 |8|March 9/10|Workday for first drafts||
 |9|March 15/16|Present first drafts|First drafts|
@@ -52,6 +52,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|20|
 |Feb. 22|[Usability study](|Feb. 22|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
 |Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
+|March 4|[Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/A7:-Storyboards-and-Mockups)|105|
 
 ### Grade breakdown
 
