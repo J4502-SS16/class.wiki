@@ -2,6 +2,8 @@
 
 This assignment will move you closer to your first draft of your site, as you'll use your creative brief as direction to create a comprehensive set of storyboards and designed mockups for your site. 
 
+Note that you have two grades for this assignment: one (80 points) for turning it in; one (25 points) for meeting with Rob and Elizabeth to go over your storyboards. 
+
 ## Due date
 This assignment is due by 5 p.m. on March 4, 2016.
 
@@ -33,16 +35,18 @@ On letter-sized paper, print out/scan/generate:
 * Upload the PDF to Slack and @ Elizabeth and Rob. We will :+1: you to tell you we got it. 
  
 ##Grading
-20 POINTS: Can I tell from the intro page what the package is about? Do I want to read it?
+* 10 POINTS: Can I tell from the intro page what the package is about? Do I want to read it?
 
-45 POINTS: Is your organization clear from the site map and wireframes? Does the content make sense where you put it? Does it work no matter how a user decides to navigate it?
+* 20 POINTS: Is your organization clear from the site map and wireframes? Does the content make sense where you put it? Does it work no matter how a user decides to navigate it?
 
-20 POINTS: Is the navigation intuitive and consistent?
+* 10 POINTS: Is the navigation intuitive and consistent?
 
-20 POINTS: Do your mockups reflect the content? Does your organization/design reflect the story you're trying to tell?
+* 20 POINTS: Do your mockups reflect the content? Does your organization/design reflect the story you're trying to tell?
 
-20 POINTS: Did you include everything, or provide explanation for what you left out? Did you explain your design decisions?
+* 20 POINTS: Did you follow your creative brief, or provide explanation for why you didn't? Did you explain your design decisions?
 
-**Total: 125 points**
+* 25 POINTS: Did you meet with Elizabeth and Rob to go over your storyboard and mockups? 
+
+**Total: 105 points**
 
 ** You will lose one leter grade (10 percent of the final amount) for each day late. 
