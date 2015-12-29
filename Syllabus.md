@@ -20,7 +20,7 @@ Class participation is **required** in this course. You are expected to give **c
 |4|Feb. 10/11|Build your first styled web page!|[Styled site](https://github.com/J4502-SS16/class/wiki/Assignment-3:-Your-first-styled-website)|
 |5|Feb. 15/16|Introduce semester project options + expectations. Begin usability module.||
 |5|Feb. 17/18|Usability||
-|6|Feb. 22/23|Present usability test results|[Usability test presentation](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Usability-Study)|
+|6|Feb. 22/23|Present usability test results|[Usability study presentation](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)|
 |6|Feb. 24/25|Typography||
 |7|Feb. 29/March 1|Type and grids|Creative Brief|
 |7|March 2/3|Color, contrast, balance.|Storyboards and mockups|
