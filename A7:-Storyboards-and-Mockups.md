@@ -28,7 +28,9 @@ On letter-sized paper, print out/scan/generate:
 
 **In your statement, you must include the one-sentence mission of your site (this should answer “ What story are you trying to tell?”)**
 
-Upload the PDF to Slack and @ Elizabeth and Rob. 
+* Must be named in this format: "group-name-A7.pdf", where group-name is your group's name.
+
+* Upload the PDF to Slack and @ Elizabeth and Rob. We will :+1: you to tell you we got it. 
  
 ##Grading
 20 POINTS: Can I tell from the intro page what the package is about? Do I want to read it?
