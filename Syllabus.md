@@ -22,7 +22,7 @@ Class participation is **required** in this course. You are expected to give **c
 |5|Feb. 17/18|Usability||
 |6|Feb. 22/23|Present usability test results|[Usability study presentation](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)|
 |6|Feb. 24/25|Typography||
-|7|Feb. 29/March 1|Type and grids|Creative Brief|
+|7|Feb. 29/March 1|Type and grids|[Creative Brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
 |7|March 2/3|Color, contrast, balance.|Storyboards and mockups|
 |8|March 7/8|HTML5||
 |8|March 9/10|Workday for first drafts||
@@ -52,16 +52,6 @@ Class participation is **required** in this course. You are expected to give **c
 |Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|20|
 |Feb. 22|[Usability study](|Feb. 22|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
 |Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
-|Feb. 26|[Information Hierarchy](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Site-Flow-&-Information-Architecture)|20|
-|March 3|[Final Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
-|March 11|[Storyboards (roughs)](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs)|20|
-|March 19|[Storyboards and Mockups (final)](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Storyboards-and-Mockups-(Final))|100|
-|Nov. 1|[index.html with body copy](https://github.com/j4502/stewart/wiki/Assignment-%239:-index.html)|40|
-|Nov. 9|[Clean-up HTML, Feedback and Second Page](https://github.com/j4502/stewart/wiki/A10)|100|
-|Nov. 19|[Basic styling (grid, typography)](https://github.com/j4502/stewart/wiki/A11)|40|
-|Nov. 30|Critiques (first class)|40|
-|Dec. 2|Critiques (second class)|n/a|
-|Dec. 4|[Styling (colors, links, theme)](https://github.com/j4502/stewart/wiki/A12)|80|
 
 ### Grade breakdown
 
