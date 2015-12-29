@@ -35,7 +35,7 @@ Class participation is **required** in this course. You are expected to give **c
 |11|April 6/7|jQuery||
 |12|April 11/12|Responsive design/media queries||
 |12|April 13/14|Responsive design/media queries||
-|13|April 18/19|Present second drafts|[Second drafts](https://github.com/J4502-SS16/class/wiki/A9:-Second-Drafts)|
+|13|April 18/19|Present second drafts|[Second drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|
 |13|April 20/21|Finish second drafts.|Group feedback|
 |14|April 25/26|Data visualization and graphing||
 |14|April 27/28|Data visualization and mapping||
@@ -54,7 +54,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
 |March 4|[Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|105|
 |March 15|[First Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%238:-First-Drafts)|100|
-|April 18|[Second Drafts](https://github.com/J4502-SS16/class/wiki/A9:-Second-Drafts)|100|
+|April 18|[Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|100|
 
 ### Grade breakdown
 
