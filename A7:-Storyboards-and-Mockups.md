@@ -1,0 +1,37 @@
+## Overview
+
+This assignment will move you closer to your first draft of your site, as you'll use your creative brief as direction to create a comprehensive set of storyboards and designed mockups for your site. 
+
+## Due date
+This assignment is due by 5 p.m. on March 4, 2016.
+
+## Directions
+For this assignment, you'll plan the site by creating wireframe sketches and a storyboard executed in a layout program. Your next assignment will be to build the site using HTML and CSS.
+
+Steps to storyboarding:
+1. 1. Think these things through: What's the story? What's the angle? What makes it unique? Who's the audience?
+1. 2. What are the elements? List them. All of them. 
+1. 3. Make a working headline and intro. 
+1. 4. Plan your site map. Determine your navigation. How will the menus be structured? How will users always get back home? Write down your site map.
+1. 5. Sketch wireframes for every page on your site. Number your site map, and label each sketch with the corresponding number (see my example). It's a good idea to sketch out different options, but please only turn in the layout structure that you're going with.
+1. 6. Think about design specifics: color choices, fonts, buttons, etc. Then make a mockup in InDesign, Photoshop, Illustrator, Fireworks — whatever software you're most comfortable with. You'll mock up the homepage and an interior page.
+ 
+## What to turn in
+On letter-sized paper, print out/scan/generate:
+1. A site map, which includes every page of the site. Use a numbering system to make sure I can follow which page I'll be taken to when I click on each button (number your wireframes this way, so I can connect it back to your site map). Make sure the navigation is fully explained.
+2. Your wireframe sketches. These need to be annotated, so I can tell what's going on each page. Draw the furniture of the page, indicating what elements go where. You're making a road map, so they should be something an outsider can follow. You must have a sketch for every page in your site. Label these with the same numbers you used in your site map, so I can see how this fits into the overall site.
+3. Your designed mockups. You should have at least two (a home page and at least one interior page) that are fully designed and show attention paid to the colors, the images, the display type. Think about the tone you're trying to convey. 
+4. Include a one-page statement (seriously, one page max) telling us why you chose to tell the story the way you did. What did you highlight and why? What extra information did you include? What influenced your design decisions? 
+**In your statement, you must include the one-sentence mission of your site (this should answer “ What story are you trying to tell?”)**
+
+Upload the PDF to Slack and @ Elizabeth and Rob. 
+ 
+##Grading
+20 POINTS: Can I tell from the intro page what the package is about? Do I want to read it?
+45 POINTS: Is your organization clear from the site map and wireframes? Does the content make sense where you put it? Does it work no matter how a user decides to navigate it?
+20 POINTS: Is the navigation intuitive and consistent?
+20 POINTS: Do your mockups reflect the content? Does your organization/design reflect the story you're trying to tell?
+20 POINTS: Did you include everything, or provide explanation for what you left out? Did you explain your design decisions?
+Total: 125 points
+
+** You will lose one leter grade (10 percent of the final amount) for each day late. 
