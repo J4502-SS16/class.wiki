@@ -9,7 +9,7 @@
 * [A7: Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Storyboards-and-Mockups)
 * [A8: First Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%238:-First-Drafts)
 * [A9: Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)
-* [A10: Second Draft Critiques]()
+* [A10: Second Draft Critique](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)
 * [Extra credit assignment](#)
 * [Extra credit assignment 2](#)
 
