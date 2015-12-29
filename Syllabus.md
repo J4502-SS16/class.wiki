@@ -55,6 +55,7 @@ Class participation is **required** in this course. You are expected to give **c
 |March 4|[Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|105|
 |March 15|[First Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%238:-First-Drafts)|100|
 |April 18|[Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|100|
+|April 21|[Second Draft Critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|25|
 
 ### Grade breakdown
 
