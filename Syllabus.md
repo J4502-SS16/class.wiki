@@ -17,7 +17,7 @@ Class participation is **required** in this course. You are expected to give **c
 |3|Feb. 1/2|Github and Atom||
 |3|Feb. 3/4|Build your first web page!|[First site](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-Build-Your-First-Website)|
 |4|Feb. 8/9|CSS||
-|4|Feb. 10/11|Build your first styled web page!|[Styled site](https://github.com/J4502-SS16/class/wiki/Assignment-3:-Your-first-styled-website)|
+|4|Feb. 10/11|Build your first styled web page!|[Styled site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Your-first-styled-website)|
 |5|Feb. 15/16|Introduce semester project options + expectations. Begin usability module.||
 |5|Feb. 17/18|Usability||
 |6|Feb. 22/23|Present usability test results|[Usability study presentation](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)|
@@ -26,7 +26,7 @@ Class participation is **required** in this course. You are expected to give **c
 |7|March 2/3|Color, contrast, balance.|[Storyboards and mockups](https://github.com/J4502-SS16/class/wiki/A7:-Storyboards-and-Mockups)|
 |8|March 7/8|HTML5||
 |8|March 9/10|Workday for first drafts||
-|9|March 15/16|Present first drafts|First drafts|
+|9|March 15/16|Present first drafts|[First drafts](https://github.com/J4502-SS16/class/wiki/A8:-First-Drafts)|
 |9|March 17/18|Browser testing||
 |10|March 21/22|CSS3||
 |10|March 23/24|CSS3||
@@ -53,6 +53,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Feb. 22|[Usability study](|Feb. 22|[User testing](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
 |Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
 |March 4|[Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/A7:-Storyboards-and-Mockups)|105|
+|March 15|[First Drafts](https://github.com/J4502-SS16/class/wiki/A8:-First-Drafts)|100|
 
 ### Grade breakdown
 
