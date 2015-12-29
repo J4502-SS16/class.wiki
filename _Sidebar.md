@@ -7,7 +7,6 @@
 * [A5: Usability study](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)
 * [A6: Creative Brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)
 
-
 * [Extra credit assignment](#)
 * [Extra credit assignment 2](#)
 
