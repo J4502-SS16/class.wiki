@@ -36,7 +36,7 @@ Class participation is **required** in this course. You are expected to give **c
 |12|April 11/12|Responsive design/media queries||
 |12|April 13/14|Responsive design/media queries||
 |13|April 18/19|Present second drafts|[Second drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|
-|13|April 20/21|Finish second drafts.|Group feedback|
+|13|April 20/21|Finish second drafts.|[Second draft critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|
 |14|April 25/26|Data visualization and graphing||
 |14|April 27/28|Data visualization and mapping||
 |15|May 2/3|Final questions and wrapups||
