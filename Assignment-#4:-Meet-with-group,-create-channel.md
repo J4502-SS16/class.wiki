@@ -8,7 +8,7 @@ This is due by 5 p.m. on Friday, Feb. 19.
 
 ### Points possible 
 
-20
+10
 
 ### Part 1: Meet with your group, in person or on a hangout
 
@@ -28,4 +28,4 @@ Invite Elizabeth and Rob to your channel and @ us on Slack when you do.
 
 ### tl;dr: 
 
-Meet with your group, jump on Slack, set up a group channel, set a weekly meeting time and send us an invite. Worth 20 points, 2 percent of your semester grade. 
+Meet with your group, jump on Slack, set up a group channel, set a weekly meeting time and send us an invite. Worth 10 points, 1 percent of your semester grade. 
