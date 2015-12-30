@@ -7,6 +7,10 @@ Note that you have two grades for this assignment: one (80 points) for turning i
 ### Due date
 This assignment is due by 5 p.m. on March 4. 
 
+### Points possible 
+
+105 (80 for assignment, 25 for group meeting) 
+
 ### Directions
 For this assignment, you'll plan the site by creating wireframe sketches and a storyboard executed in a layout program. Your next assignment will be to build the site using HTML and CSS.
 
