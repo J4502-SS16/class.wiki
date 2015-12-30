@@ -1,5 +1,6 @@
 ### Assignments
 
+* [A0: Participation](https://github.com/J4502-SS16/class/wiki/Assignment-%230:-Participation)
 * [A1: Join Slack and GitHub](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)
 * [A2: Your first website](https://github.com/J4502-SS16/class/wiki/Assignment-%232:-Build-Your-First-Website)
 * [A3: Your first styled website](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Your-first-styled-website)
