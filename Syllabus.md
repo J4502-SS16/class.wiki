@@ -56,6 +56,7 @@ Class participation is **required** in this course. You are expected to give **c
 |March 15|[First Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%238:-First-Drafts)|100|
 |April 18|[Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|100|
 |April 21|[Second Draft Critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|25|
+|May 9|[Final Project Presentation](https://github.com/J4502-SS16/class/wiki/Final-Project)|300|
 
 ### Grade breakdown
 
