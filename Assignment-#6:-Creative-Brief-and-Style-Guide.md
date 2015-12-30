@@ -2,10 +2,10 @@
 
 This assignment will lay the foundation for your team's final project. While small tweaks are okay, it's important to use your creative brief as a reference point. Why? This helps your team avoid scope creep, feature bloat and panic at the end of the semester.
 
-## Due date
+### Due date
 This assignment is due by 5 p.m. on Feb. 29, 2016.
 
-## Directions
+### Directions
 - Create *one* creative brief and style guide per team.
 - Must be in .PDF format
 - Must be named in this format: "group-name-A6.pdf", where group-name is your group's name.
@@ -36,11 +36,11 @@ A great **style guide** covers design specifics:
 - logo (probably not needed in this project)
 
 
-We've added an [on-going list](https://github.com/J4502-SS16/class/wiki/Class-Resources-List) of resources / examples.
+We've added an [ongoing list](https://github.com/J4502-SS16/class/wiki/Class-Resources-List) of resources/examples.
 
 ***
 
-## Example Creative Brief for LuluLemon (fictional)
+### Example Creative Brief for LuluLemon (fictional)
 
 ### Target Audience
 Our primary target audience are females who range from lightly active to very active. Their workout activities include yoga and running. We will be heavily targeting 25-40 year olds.
@@ -119,3 +119,7 @@ Christina lives in Houston, Texas with her husband and three boys. She's a stay-
 #### 4. Samantha Simmons, 29, Female
 
 Sam lives in Boston with her long-term girlfriend. She remains cool under pressure—she's worked as an EMT for the past 3 years. She just got into running (via Couch to 5K) and wants to treat herself for completing her first 5K. She uses a Nexus 6 and wears a Fitbit.
+
+### tl;dr: 
+
+Write a creative brief and style guide for your project. This will serve as a guide for your project all semester long, so take it seriously. Worth 50 points, 5 percent of your semester grade. 
