@@ -5,6 +5,10 @@ This will be a live version of your site, with pages built and styles applied. I
 ### Due date
 This assignment is due by class time on March 15, 2016.
 
+### Points possible 
+
+100
+
 ### What should you build?
 
 You will need: 
