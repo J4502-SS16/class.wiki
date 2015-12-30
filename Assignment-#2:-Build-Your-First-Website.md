@@ -25,6 +25,14 @@ This is due by 5 p.m. on Thursday, Feb. 4, 2015.
 * Coded correctly — links work, using appropriate tags, using XHTML, has page title (10 points)
 * Code validates (5 points)
 
-Send your link from Github Pages to your section instructor via DM on Slack.
+Total: 25 points
+
+**Note: Assignments not turned in by their due date drop a letter grade for each day late.**
+
+Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
 
 If you have any questions at all, feel free to ask. :+1: 
+
+### tl;dr: 
+
+Build a website, post a picture of yourself on it, push it to GH-Pages, send us a link. Worth 25 points, 2.5 percent of your semester grade. 
