@@ -2,10 +2,10 @@
 
 It's common in any design environment to give and get feedback, so this will give you some experience on how to write feedback for your classmates. So this assignment will give you a chance to do that. You'll need to pay attention during the presentations to write good feedback. 
 
-## Due date
+### Due date
 This assignment is due by 5 p.m. on Friday, April 22, 2016.
 
-## What should you write?
+### What should you write?
 
 Pick one of the projects in class (not yours), and look at the site. Try to put yourself in the mindset of a user who's coming to this to _________ (whatever their site does). Pick a thing or two to do, then do them, and then write feedback based on what you saw. 
 
@@ -31,10 +31,14 @@ Don't:
 
 * offer useless feedback (I don't like ______)
 
-## Turning it in
+### Turning it in
 
 Write your critique on [Medium](https://medium.com), and include screenshots of your process. Be sure to include the URL of the project you tested. If you have other suggested sites to look at, or solutions to try, include those as well. 
 
 Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
+
+### tl;dr: 
+
+Pick another group's website to critique. Critique it, and post your critique on Medium. Worth 25 points, 2.5 percent of your semester grade. 
