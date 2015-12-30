@@ -2,10 +2,10 @@
 
 This will be a live version of your site, with pages built and styles applied. It will also be the first time we get to see your sites live, and hear in class your explanations for what you've built. 
 
-## Due date
+### Due date
 This assignment is due by class time on March 15, 2016.
 
-## What should you build?
+### What should you build?
 
 You will need: 
 
@@ -29,13 +29,13 @@ You will *not* need:
 
 * to make this pixel-perfect on every device, or make it look good on the desktop. Yet. 
 
-## What to turn in
+### What to turn in
 
 You'll need to build a home page, an index page that includes links to all the content (this can also be the home page), and at least three pages that showcase different types of content or different templates that you're using. If you don't have three types of template in your site, or if you're confused about what any of this means, talk to Elizabeth and Rob to clarify. 
 
 Push your pages to Github Pages. Whatever you push, you should be ready to present in class. You'll present your designs in whatever section you happen to be in. 
 
-## Journalism, organization and design:
+### Journalism, organization and design:
 
 * This is a journalistic exercise. What story are you telling? How are you going to get the main points across? Don't get so distracted by technology that you forget to focus on the story.
 
@@ -45,7 +45,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 
 * With this assignment, design starts to count. Think carefully about your typography and color choices, and about the overall tone of your package. Are you matching the tone of the content? Does your site feel professional? Does it feel intentionally designed, with no default type or stylings? Does the design enhance the content rather than distract from it?
 
-## Requirements:
+### Requirements:
 
 * All positioning and styling are to be done in one external css file, not in the html. Tables should be used only if you have an actual table, not for layout. Make sure every page has a title.
 
@@ -53,7 +53,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 
 * Test your site on multiple phones, big and small, iPhones and non-iPhones. In your one-page statement, mention what you learned from that, and what changes you made based on it, if any.
 
-## Grading: 
+### Grading: 
 
 * Introduction (20) Is the topic clear without having to read too much? Do I get a clear picture of what kind of story this is, so I can make an informed decision about whether I want to dive in? Do I feel invited in? Does the the display type reflect the tone of the content? If one of the designer's jobs is to sell the content, are you selling it?
 
@@ -68,3 +68,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 Total: 100 points possible 
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
+
+### tl;dr: 
+
+Build a draft of your website, and push it to GH-Pages. Be ready to present it in class. If you have any questions, see Elizabeth or Rob. Worth 100 points, 10 percent of your semester grade. 
