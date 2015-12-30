@@ -4,7 +4,7 @@ This is an easy set of points, with only two steps.
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Feb. 19, 2015.
+This is due by 5 p.m. on Friday, Feb. 19.
 
 ### Points possible 
 
@@ -26,3 +26,6 @@ _Why set this? So you have it on the calendar and won't schedule over it_
 ### Part 4: Invite us to your channel. 
 Invite Elizabeth and Rob to your channel and @ us on Slack when you do. 
 
+### tl;dr: 
+
+Meet with your group, jump on Slack, set up a group channel, set a weekly meeting time and send us an invite. Worth 20 points, 2 percent of your semester grade. 
