@@ -5,6 +5,10 @@ The second draft of your site should incorporate feedback that you got on your f
 ### Due date
 This assignment is due by class time on April 18.
 
+### Points possible 
+
+100
+
 ### What should you build?
 
 You will need: 
