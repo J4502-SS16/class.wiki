@@ -41,3 +41,7 @@ Be sure to choose a username that won't embarrass you in 5 years. Should you cho
 ### Part 4: Accept invite to J4502 Organization
 
 Once you've sent me your Github username, I'll add you to the this Organization. You'll receive an email notification. Once you've joined, I'll be able to give you credit for this assignment. :+1:
+
+## tl;dr: 
+
+Join Slack and Github, download the apps. Download Atom. 20 points possible, 2 percent of your semester grade. 
