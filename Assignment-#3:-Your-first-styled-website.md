@@ -48,10 +48,16 @@ CSS (18 points) This includes:
 
 Code validates — XHTML and CSS (5 points)
 
+Total: 25 points 
+
 ###Turning it in
 
-Send your link from Github Pages to your section instructor via DM on Slack. 
+Send your link from Github Pages to Elizabeth and Rob via DM on Slack. 
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
 If you have any questions at all, feel free to ask. :+1: 
+
+### tl;dr: 
+
+Add styles to your website (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 25 points, 2.5 percent of your semester grade. 
