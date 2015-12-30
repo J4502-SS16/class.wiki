@@ -5,6 +5,10 @@ It's common in any design environment to give and get feedback, so this will giv
 ### Due date
 This assignment is due by 5 p.m. on Friday, April 22, 2016.
 
+### Points possible 
+
+25
+
 ### What should you write?
 
 Pick one of the projects in class (not yours), and look at the site. Try to put yourself in the mindset of a user who's coming to this to _________ (whatever their site does). Pick a thing or two to do, then do them, and then write feedback based on what you saw. 
