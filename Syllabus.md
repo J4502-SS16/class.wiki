@@ -41,7 +41,7 @@ Class participation is **required** in this course. You are expected to give **c
 |14|April 27/28|Data visualization and mapping||
 |15|May 2/3|Final questions and wrapups||
 |15|May 4/5|Final questions and wrapups||
-|Finals|tbd|Final presentations!|Final assignment|
+|Finals|tbd|Final presentations!:heart_eyes_cat:|[Final assignment](https://github.com/J4502-SS16/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
@@ -71,9 +71,9 @@ Class participation is **required** in this course. You are expected to give **c
 |Total points available|1,000|100%|
 
 #### Attendance
-Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
+Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-SS16/class/wiki/Assignment-%230:-Participation)
 
 Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
 
 #### Extra credit
-This course will have two, small extra credit assignments. I'm still determining what that will be. I'll keep you posted and will notify the entire class when it's decided.
+This course will have two, small extra credit assignments, to be posted later in the semester. 
