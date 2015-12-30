@@ -27,6 +27,7 @@ Be sure to choose a username that won't embarrass you in 5 years. Should you cho
 5. Make sure to fill out your first and last name.
 6. Add a profile picture
 7. Introduce yourself on the #hello-world channel:
+
 * Where you're from
 * What you're studying
 * What you hope to get out of this course
