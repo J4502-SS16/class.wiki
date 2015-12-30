@@ -47,3 +47,7 @@ Total: 150 points possible
 * Self evaluation (50): What did you individually contribute to your group? How did you negotiate scheduling conflicts, differences of opinion, merge conflicts and the other inevitable group work issues that happen? 
 
 * Peer evaluation (50): How did your group members respond to your work? What did they have to say about your contributions? 
+
+Total: 150 points possible 
+
+**Total: 300 points possible for final grade**
