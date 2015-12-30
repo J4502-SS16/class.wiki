@@ -5,6 +5,10 @@ This assignment will lay the foundation for your team's final project. While sma
 ### Due date
 This assignment is due by 5 p.m. on Feb. 29, 2016.
 
+### Points possible 
+
+50
+
 ### Directions
 - Create *one* creative brief and style guide per team.
 - Must be in .PDF format
