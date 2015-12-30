@@ -6,7 +6,7 @@ Throughout the semester, you'll be developing these skills. Applying this mental
 
 ### Due date
 
-This is due by your section's class time on Feb. 22 or 23, 2015 (in other words, W6D1 in your section)
+This is due by your section's class time on Feb. 22 or 23.
 
 ### Points possible 
 
@@ -36,7 +36,7 @@ After they're done with the tasks, go through your notes and see if anything nee
  
 ### Turn this in: 
 
-**Note:** [This file is what you'll turn in.](https://missouri.box.com/s/4tt4xqqho1q7hnru9zvomxcncvwktori) As you go through the steps below, you'll see that there's a spot for almost everything in that file. So fill that out and you're ok. 
+**Note:** [The completed version of this file is what you'll turn in.](https://missouri.box.com/s/4tt4xqqho1q7hnru9zvomxcncvwktori) As you go through the steps below, you'll see that there's a spot for almost everything in that file. So fill that out and you're ok. 
 
 1. A short description of the site (including a url, of course). Tell me why you chose it and how you guess most people use it. **5 POINTS**
 
@@ -53,5 +53,11 @@ This includes:
 4. A synthesis of the three tests, describing the top three to five problems you'd recommend as needing attention, based on the three sessions. Address how these problems could be fixed. **50 POINTS**
 
 5. A report, in the form of a letter to be given to the organization, written conversationally and in a way that will not provoke defensiveness. Make it clear you didn't choose their site because it had problems, but because ___________ (whatever made you choose it). Summarize what you asked users to do and what you found. Use screenshots to illustrate your points. **25 POINTS**
- 
+
+Total: 150 points
+
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
+
+### tl;dr: 
+
+Pick a local site, write some tests, test with three users, fill out the usability test form, turn it in. Worth 150 points, 15 percent of your semester grade. 
