@@ -4,10 +4,10 @@ This assignment will move you closer to your first draft of your site, as you'll
 
 Note that you have two grades for this assignment: one (80 points) for turning it in; one (25 points) for meeting with Rob and Elizabeth to go over your storyboards. 
 
-## Due date
-This assignment is due by 5 p.m. on March 4, 2016.
+### Due date
+This assignment is due by 5 p.m. on March 4. 
 
-## Directions
+### Directions
 For this assignment, you'll plan the site by creating wireframe sketches and a storyboard executed in a layout program. Your next assignment will be to build the site using HTML and CSS.
 
 Steps to storyboarding:
@@ -19,7 +19,7 @@ Steps to storyboarding:
 5. Sketch wireframes for every page on your site. Number your site map, and label each sketch with the corresponding number (see my example). It's a good idea to sketch out different options, but please only turn in the layout structure that you're going with.
 6. Think about design specifics: color choices, fonts, buttons, etc. Then make a mockup in InDesign, Photoshop, Illustrator, Fireworks — whatever software you're most comfortable with. You'll mock up the homepage and an interior page.
  
-## What to turn in
+### What to turn in
 
 On letter-sized paper, print out/scan/generate:
 
@@ -34,7 +34,7 @@ On letter-sized paper, print out/scan/generate:
 
 * Upload the PDF to Slack and @ Elizabeth and Rob. We will :+1: you to tell you we got it. 
  
-##Grading
+### Grading
 * 10 POINTS: Can I tell from the intro page what the package is about? Do I want to read it?
 
 * 20 POINTS: Is your organization clear from the site map and wireframes? Does the content make sense where you put it? Does it work no matter how a user decides to navigate it?
@@ -47,6 +47,10 @@ On letter-sized paper, print out/scan/generate:
 
 * 25 POINTS: Did you meet with Elizabeth and Rob to go over your storyboard and mockups? 
 
-**Total: 105 points**
+Total: 105 points
 
-** You will lose one leter grade (10 percent of the final amount) for each day late. 
+**You will lose one leter grade (10 percent of the final amount) for each day late.** 
+
+### tl;dr: 
+
+Sketch out the design for your site, storyboard the paths through it, make mockups for a home page and an interior page, write a one-page brief about it, and turn it in on Slack. Worth 105 points, 10.5 percent of your semester grade.  
