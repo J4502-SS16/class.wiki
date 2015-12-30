@@ -2,10 +2,10 @@
 
 The second draft of your site should incorporate feedback that you got on your first draft, and have better solutions in place than what you had the first time. It would be highly unusual to present a second draft that's unchanged from the first draft. These sites should also be using media queries or some similar technique to switch the display when it goes from mobile to desktop view.  
 
-## Due date
+### Due date
 This assignment is due by class time on April 18, 2016.
 
-## What should you build?
+### What should you build?
 
 You will need: 
 
@@ -27,19 +27,19 @@ You will *not* need:
 
 * to make this pixel-perfect on every device, but you should have fallbacks in place for items that may not work. 
 
-## What to turn in
+### What to turn in
 
 A home page, an index page (which could also be the home page), and one type of each page you're building. In other words, if there is a type of page that's used frequently, you only need to build one of them; but, you need to build an example of each different type of page your site will have. If you're confused about what to build, talk to Elizabeth and Rob. 
 
 Push your pages to Github Pages. Whatever you push, you should be ready to present in class. You'll present your designs in whatever section you happen to be in. 
 
-## Journalism, organization and design:
+### Journalism, organization and design:
 
 * This is a journalistic exercise. What story are you telling? How are you going to get the main points across? Don't get so distracted by technology that you forget to focus on the story.
 
 * With this assignment, design matters more than it did in the first draft. Have you taken feedback into account? Are you matching the tone of the content? Does your site feel professional? Does it feel intentionally designed, with no default type or stylings? Does the design enhance the content rather than distract from it? Does the design work on mobile and desktop sites? 
 
-## Requirements:
+### Requirements:
 
 * All positioning and styling are to be done in one external css file, not in the html. Tables should be used only if you have an actual table, not for layout. Make sure every page has a title.
 
@@ -47,7 +47,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 
 * Test your site on multiple phones, big and small, iPhones and non-iPhones, as well as on the desktop. At a minimum, test with Chrome on a Mac and IE on a PC. In your one-page statement, mention what you learned from that, and what changes you made based on it, if any.
 
-## Grading: 
+### Grading: 
 
 * Introduction (10) Is the topic clear without having to read too much? Do I get a clear picture of what kind of story this is, so I can make an informed decision about whether I want to dive in? Do I feel invited in? Does the the display type reflect the tone of the content? If one of the designer's jobs is to sell the content, are you selling it?
 
@@ -62,3 +62,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 Total: 100 points possible 
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
+
+### tl;dr: 
+
+Build a website that improves on your first draft. Make sure to take into account the feedback you've gotten from the first draft. Worth 100 points, 10 percent of your semester grade. 
