@@ -45,3 +45,6 @@ You will be evaluated on your group work in several ways:
 
 We will have two small extra credit assignments throughout the semester. They will each count for 20 points, 2 percent of your grade, and will be added to your participation grade. 
 
+## tl;dr: 
+
+Come to class, talk in class, give good feedback, do work in your group. Worth 100 points, 10 percent of your semester grade. 
