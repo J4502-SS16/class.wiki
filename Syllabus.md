@@ -52,12 +52,13 @@ Class participation is **required** in this course. You are expected to give **c
 |Feb. 11|[Your first styled site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Your-first-styled-website)|25|
 |Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
 |Feb. 22|[Usability study](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
-|Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|100|
+|Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
 |March 4|[Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|105|
 |March 15|[First Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%238:-First-Drafts)|100|
 |April 18|[Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|100|
 |April 21|[Second Draft Critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|25|
 |May 9|[Final Project Presentation](https://github.com/J4502-SS16/class/wiki/Final-Project)|300|
+|May 9|[Participation](https://github.com/J4502-SS16/class/wiki/Assignment-%230:-Participation)|100|
 
 ### Grade breakdown
 
