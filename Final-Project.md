@@ -2,19 +2,19 @@
 
 The final draft of your site should incorporate all the feedback you've gotten up to this point and should be publication-ready. Elizabeth and Rob should be able to take your templates and push them to the web the same day as you turn this in. 
 
-## Due date
+### Due date
 
 This assignment is due during our class final time, 12:30-2:30 p.m. Monday, May 9, 2016. **Attendance at the final is mandatory.**
 
-## Points possible 
+### Points possible 
 
 300, divided between an individual (150 points) and a group (150 points) grade. Every member of the group gets the same group grade; each member will get their own individual grade. 
 
-## What should you build?
+### What should you build?
 
 This is the final version of your project, so it should include all the types of pages you'll need to have on your final site (one example of each unique page is fine). This is meant to be a complete product (immediately publishable). Your type, grids, space, color and other design elements should be final. Interactive elements should be working, and the site should work well both on mobile and on desktop views. There should be only one external stylesheet for your pages (see Elizabeth and Rob for exceptions). 
 
-## What to turn in
+### What to turn in
 
 Your finished site, published on Github Pages. Your whole group will present the site to the classes. 
 
@@ -24,7 +24,7 @@ Your finished site, published on Github Pages. Your whole group will present the
 
 * Include a one-page statement about the decisions you made. If you decide to ignore some portion of your feedback from A8, defend that decision in your statement. Explain what story you're trying to tell, and how you're telling it through the design and organization of your site. Be sure to include content-based reasons for your design decisions.
 
-## Grading (group): 
+### Grading (group): 
 
 * Introduction (10) Is the topic clear without having to read too much? Do I get a clear picture of what kind of story this is, so I can make an informed decision about whether I want to dive in? Do I feel invited in? Does the the display type reflect the tone of the content? If one of the designer's jobs is to sell the content, are you selling it?
 
@@ -40,7 +40,7 @@ Total: 150 points possible
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
-## Grading (individual):
+### Grading (individual):
 
 * Github and Slack (50): Did you participate in discussions about group work? Were you active in the decision-making process? Were you respectful of other group members' ideas, though, feedback, and time? Did you push code to Github, or at least contribute in the group that was pushing code? 
 
@@ -51,3 +51,7 @@ Total: 150 points possible
 Total: 150 points possible 
 
 **Total: 300 points possible for final grade**
+
+### tl;dr: 
+
+This is your final project, you should read the above carefully. Worth 300 points, 30 percent of your semester grade. 
