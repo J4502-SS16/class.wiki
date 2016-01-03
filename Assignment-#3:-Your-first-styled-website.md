@@ -12,7 +12,7 @@ This is due by 5 p.m. on Thursday, Feb. 11.
 
 ### Steps to take:
 
-First step: make a copy of your first assignment on GitHub. Move the code to a new page, call it it oldindex.html, or something similar. You'll style your index.html page (the idea is to keep the old, unstyled version along with your new styled version of index.html).
+First step: make a copy of your first assignment on GitHub. Move the code to a new page, call it oldindex.html, or something similar. You'll style your index.html page (the idea is to keep the old, unstyled version along with your new styled version of index.html).
 
 Only change to your content: Add a link to assignment 1.
 
