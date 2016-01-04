@@ -22,7 +22,7 @@ Then, give them the three tasks to do. Hand them the scenario you typed up. Each
 After they're done with the tasks, go through your notes and see if anything needs followup.
 
 # Turn this in
-Note: The completed version of this file is what you'll turn in. As you go through the steps below, you'll see that there's a spot for almost everything in that file. So fill that out and you're ok.
+Note: [The completed version of this file is what you will turn in](https://missouri.box.com/s/4tt4xqqho1q7hnru9zvomxcncvwktori). As you go through the steps below, you'll see that there's a spot for almost everything in that file. So fill that out and you're ok.
 
 Your tasks/scenarios: The same for each participant.
 
