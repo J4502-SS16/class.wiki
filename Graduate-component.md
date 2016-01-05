@@ -15,9 +15,9 @@ I suggest you make an audio recording of the tests. It allows you to focus on ob
 
 First, get the participants talking.
 
-Find out participants' age and job. Have them describe to you their Internet usage — what they mostly do online, and how many hours per day or week they typically spend. Make sure they understand there aren't right or wrong answers, and that they're doing you (and the site) a favor. Then show them the home page and ask them to tell you what they think the purpose of the site is, what they'd likely click on and why, if anything confuses them, etc. They're not clicking at this point, just looking around and thinking out loud. Use your interview skills to stay neutral, not guiding their answers or experience.
+Find out participants' age and job. Have them describe to you their Internet usage — what they mostly do online, and how many hours per day or week they typically spend. Make sure they understand there aren't right or wrong answers, and that they're doing you (and the site) a favor. Then show them the home page and ask them to tell you what they think the purpose of the site is, what they'd likely tap on and why, if anything confuses them, etc. They're not tapping at this point, just looking around and thinking out loud. Use your interview skills to stay neutral, not guiding their answers or experience.
 
-Then, give them the three tasks to do. Hand them the scenario you typed up. Each task should take at least a few steps (not just a one-click answer). Record where they seem to get confused, how long the task takes them, what observations they have along the way. Avoid having them use the search option.
+Then, give them the three tasks to do. Hand them the scenario you typed up. Each task should take at least a few steps (not just a one-tap answer). Record where they seem to get confused, how long the task takes them, what observations they have along the way. Avoid having them use the search option.
 
 After they're done with the tasks, go through your notes and see if anything needs followup.
 
