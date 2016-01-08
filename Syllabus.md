@@ -96,7 +96,7 @@ Academic misconduct includes but is not limited to the following:
 
 When in doubt about plagiarism, paraphrasing, quoting or collaboration, consult with your instructor. For closed-book exams and exercises, academic misconduct includes conferring with other class members, copying or reading someone else's test and using notes and materials without prior permission of the instructor. For open-book exams and exercises, academic misconduct includes copying or reading someone else's work.
 
-####Classroom Misconduct
+#### Classroom Misconduct
 Classroom misconduct is defined by the University of Missouri’s collected rules and regulations are also outlined in the M-Book Student Code of Conduct.  
 
 Classroom misconduct can include obstruction or disruption of teaching, such as late arrival or early departure or failure to turn off mobile devices unless otherwise instructed. 
@@ -107,7 +107,7 @@ Classroom misconduct can also include misuse of computing resources, harassment,
 
 Under MU policy, your instructor has the right to ask for your removal from the course for misconduct, disruptive behavior or excessive absences. The instructor then has the right to issue a grade of withdraw, withdraw failing or F. The instructor alone is responsible for assigning the grade in such circumstances.
 
-####Dishonesty and Misconduct Reporting Procedures
+#### Dishonesty and Misconduct Reporting Procedures
 MU faculty are required to report all instances of academic dishonesty or classroom misconduct to the appropriate campus officials. Allegations of classroom misconduct must be reported to MU’s Office of Student Conduct. Allegations of academic misconduct must be reported to MU's Office of the Provost. 
 
 ####Professional Standards and Ethics
@@ -117,18 +117,18 @@ The School of Journalism is committed to the highest standards of academic and p
 
 University of Missouri System Executive Order No. 38 lays out principles regarding the sanctity of classroom discussions at the university. The policy is described fully in Section 200.015 of the Collected Rules and Regulations. In this class, students may make audio or video recordings of course activity unless specifically prohibited by the faculty member. However, the redistribution of audio or video recordings of statements or comments from the course to individuals who are not students in the course is prohibited without the express permission of the faculty member and of any students who are recorded. Students found to have violated this policy are subject to discipline in accordance with provisions of section 200.020 of the Collected Rules and Regulations of the University of Missouri pertaining to student conduct matters.
 
-####Title IX Information: 
+#### Title IX Information: 
 The University of Missouri prohibits all forms of sex or gender discrimination, including sex-based violence.  If you or someone you know has experienced sex discrimination or been harassed or assaulted, you can get help at the Relationship & Sexual Violence Prevention (RSVP) Center, a confidential resource, at [rsvp@missouri.edu](mailto:rsvp@missouri.edu) or (573) 882-6638, or go to [www.rsvp.missouri.edu](http://www.rsvp.missouri.edu).  You can also contact the Title IX Office ([title9@missouri.edu](mailto:title9@missouri.edu) ); (573) 882-3880; or [www.title9.missouri.edu](www.title9.missouri.edu) ). Because we care about our community, Mizzou employees are required to report all incidents of sex discrimination to the Title IX Office. 
 
-#####Students with Disabilities:
+#### Students with Disabilities:
 If you anticipate barriers related to the format or requirements of this course, if you have emergency medical information to share with me, or if you need to make arrangements in case the building must be evacuated, please let me know as soon as possible.
 
 If disability related accommodations are necessary (for example, a note taker, extended time on exams, captioning), please register with the MU Disability Center, S5 Memorial Union, 573-882-4696, and then notify me of your eligibility for reasonable accommodations.
 
-####Religious Holidays
+#### Religious Holidays
 Students are excused for recognized religious holidays. Let your instructor know in advance if you have a conflict.
 
-####Intellectual Pluralism
+#### Intellectual Pluralism
 The University community welcomes intellectual diversity and respects student rights. Students who have questions concerning the atmosphere in this class (including respect for diverse opinions) may contact your faculty chair or associate dean; or the director of the [Office of Students Rights and Responsibilities](http://osrr.missouri.edu/); the MU Equity Office, or [equity@missouri.edu](mailto:equity@missouri.edu).
 
 All students will have the opportunity to submit an anonymous evaluation of the instructor(s) at the end of the course.
