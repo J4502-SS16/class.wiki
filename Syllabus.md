@@ -29,7 +29,7 @@ Class participation is **required** in this course. You are expected to give **c
 |9|March 17/18|Browser testing||
 |10|March 21/22|CSS3||
 |10|March 23/24|CSS3||
-|Break|March 28-31|Spring Break! No class. Throw a party.:surfer:|
+|Break|March 28-31|Spring Break! No class. Throw a party. :surfer: |
 |11|April 4/5|JavaScript||
 |11|April 6/7|jQuery||
 |12|April 11/12|Responsive design/media queries||
