@@ -136,11 +136,11 @@ All students will have the opportunity to submit an anonymous evaluation of the 
 ####Professional Values and Competencies:
 The Accrediting Council on Education in Journalism and Mass Communications requires that, irrespective of their particular specialization, all graduates should be aware of certain core values and competencies. In this class, we will focus particularly on competencies that ensure students will be able to:
 
-*demonstrate an understanding of gender, race, ethnicity, sexual orientation and, as appropriate, other forms of diversity in domestic society in relation to mass communications; 
-*demonstrate an understanding of the diversity of peoples and cultures and of the significance and impact of mass communications in a global society;
-*understand concepts and apply theories in the use and presentation of images and information;
-*demonstrate an understanding of professional ethical principles and work ethically in pursuit of truth, accuracy, fairness and diversity;
-*think critically, creatively and independently;
-*critically evaluate their own work and that of others for accuracy and fairness, clarity, appropriate style and grammatical correctness;
-*apply basic numerical and statistical concepts;
-*apply current tools and technologies appropriate for the communications professions in which they work, and to understand the digital world.
+* demonstrate an understanding of gender, race, ethnicity, sexual orientation and, as appropriate, other forms of diversity in domestic society in relation to mass communications; 
+* demonstrate an understanding of the diversity of peoples and cultures and of the significance and impact of mass communications in a global society;
+* understand concepts and apply theories in the use and presentation of images and information;
+* demonstrate an understanding of professional ethical principles and work ethically in pursuit of truth, accuracy, fairness and diversity;
+* think critically, creatively and independently;
+* critically evaluate their own work and that of others for accuracy and fairness, clarity, appropriate style and grammatical correctness;
+* apply basic numerical and statistical concepts;
+* apply current tools and technologies appropriate for the communications professions in which they work, and to understand the digital world.
