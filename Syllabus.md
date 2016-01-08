@@ -40,7 +40,7 @@ Class participation is **required** in this course. You are expected to give **c
 |14|April 27/28|Data visualization and mapping||
 |15|May 2/3|Final questions and wrapups||
 |15|May 4/5|Final questions and wrapups||
-|Finals|tbd|Final presentations! :heart_eyes_cat:|[Final assignment](https://github.com/J4502-SS16/class/wiki/Final-Project)|
+|Finals|12:30-2:30 p.m., Monday, May 9.|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/J4502-SS16/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
