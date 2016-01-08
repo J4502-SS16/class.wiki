@@ -2,6 +2,31 @@
 
 ***
 
+#### Meeting Times
+
+Section 1: 9:30 - 10:45 a.m. Tuesday/Thursday, 45 Walter Williams
+
+Section 2: 1 - 2:15 p.m. Monday/Wednesday, 45 Walter Williams
+
+#### Instructors
+
+**Section 1: Rob Weir**
+
+Office: 207 Lee Hills Hall
+
+Office phone:
+
+Email: weirr@missouri.edu
+
+
+**Section 2: Elizabeth Stephens**
+
+Office: 316B Lee Hills Hall
+
+Office phone: 573-882-9951; cellphone: 434-249-3160
+
+Email: stephensec@missouri.edu
+
 ### Feedback
 
 Class participation is **required** in this course. You are expected to give **constructive** design feedback to your peers.
