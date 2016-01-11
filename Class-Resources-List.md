@@ -34,9 +34,13 @@ Here you'll find a list of class resources that will help you through various as
 
 ## CSS References 
 - [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
+- [Can I still use "px"?](http://vanseodesign.com/css/em-px/)
 
 ## Typography 
 - [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
+- [Fonts In Use](http://fontsinuse.com)
+- [Professional Web Typography](https://prowebtype.com)
+
 
 ## Design Inspiration 
 - [A Single Div](http://a.singlediv.com)
@@ -45,7 +49,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
 
 ## The Creative Process
--[McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
+- [McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
 
 ## Great Style Guides or Brand Guidelines
 
@@ -68,4 +72,3 @@ Here you'll find a list of class resources that will help you through various as
 - [Do websites need to look exactly the same in every browser?](http://dowebsitesneedtolookexactlythesameineverybrowser.com)
 - [Should I use a carousel?](http://shouldiuseacarousel.com)
 - [How To Pronounce "Gif"](http://i.imgur.com/Um74r.gif)
-
