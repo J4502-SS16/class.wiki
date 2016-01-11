@@ -12,12 +12,14 @@ Here you'll find a list of class resources that will help you through various as
 - [Style Versus Design](https://web.archive.org/web/20110330203746/http://www.adobe.com/designcenter/dialogbox/stylevsdesign/)
 - [Object-Oriented UX](http://alistapart.com/article/object-oriented-ux)
 - [Content As Medium](http://mattgemmell.com/content-as-medium/)
+- [Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
+- [Discourse in Web Design](http://jasonsantamaria.com/articles/discourse-in-web-design)
+- [How Designers Destroyed the World](https://vimeo.com/68470326)
 
 ## Matters of Size
 - [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
 
 ## Inadvertent Algorithmic Cruelty
-
 - [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
 
 ## Content Blocking 
@@ -26,6 +28,24 @@ Here you'll find a list of class resources that will help you through various as
 ## Bad Computing 
 - [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
 - [Everything Is Broken](https://medium.com/message/everything-is-broken-81e5f33a24e1#.kh2kdh9a9)
+- [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
+
+## HTML References 
+
+## CSS References 
+- [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
+
+## Typography 
+- [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
+
+## Design Inspiration 
+- [A Single Div](http://a.singlediv.com)
+- [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
+- [Borderland](http://apps.npr.org/borderland/)
+- [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
+
+## The Creative Process
+-[McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
 
 ## Great Style Guides or Brand Guidelines
 
@@ -37,8 +57,15 @@ Here you'll find a list of class resources that will help you through various as
 - [Dropbox](https://www.dropbox.com/branding)
 - [Twitter](https://about.twitter.com/company/brand-assets)
 
-## Resources:
+## Creative Brief Resources:
 
 - [UI Names](http://uinames.com/)
 - [UI Faces](http://uifaces.com/)
+
+## One-Liners
+
+- [If someone from the 1950s suddenly appeared today, what would be the most difficult thing to explain to them about life today?](http://www.themachinestarts.com/article_images/redditq.jpg)
+- [Do websites need to look exactly the same in every browser?](http://dowebsitesneedtolookexactlythesameineverybrowser.com)
+- [Should I use a carousel?](http://shouldiuseacarousel.com)
+- [How To Pronounce "Gif"](http://i.imgur.com/Um74r.gif)
 
