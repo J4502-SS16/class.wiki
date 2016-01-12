@@ -7,6 +7,7 @@ If you're looking for more specific links, hit these:
 * [Course schedule and weekly topics](https://github.com/J4502-SS16/class/wiki/Syllabus#course-schedule)
 * [Course milestones and assignment due dates](https://github.com/J4502-SS16/class/wiki/Syllabus#milestones-and-due-dates)
 * [Grade breakdown](https://github.com/J4502-SS16/class/wiki/Syllabus#grade-breakdown)
+* [Text requirements](https://github.com/J4502-SS16/class/wiki/Syllabus#text-requirements)
 * [Attendance policy](https://github.com/J4502-SS16/class/wiki/Syllabus#attendance)
 * [Extra credit](https://github.com/J4502-SS16/class/wiki/Syllabus#attendance)
 * [Academic honesty](https://github.com/J4502-SS16/class/wiki/Syllabus#academic-honesty)
