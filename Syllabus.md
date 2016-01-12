@@ -97,6 +97,13 @@ Class participation is **required** in this course. You are expected to give **c
 |Final project (individual grade)|150|15%|
 |Total points available|1,000|100%|
 
+#### Text Requirements 
+
+**Required**
+- Subscription to [Treehouse](https://teamtreehouse.com/)
+- [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
+- [Don't Make Me Think, Revisited](http://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515/ref=sr_1_1?ie=UTF8&qid=1445545539&sr=8-1&keywords=don't+make+me+think+by+krug)
+
 #### Attendance
 Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside). [You can read more about the attendance/participation requirements here.](https://github.com/J4502-SS16/class/wiki/Assignment-%230:-Participation)
 
