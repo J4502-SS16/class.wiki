@@ -24,6 +24,7 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Content Blocking 
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
+- [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
 
 ## Bad Computing 
 - [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
