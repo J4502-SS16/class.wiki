@@ -32,10 +32,29 @@ Here you'll find a list of class resources that will help you through various as
 - [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
 
 ## HTML References 
+- [HTML Tutorial](http://www.w3schools.com/html/default.asp)
+- [HTML tag definitions](http://www.w3schools.com/tags/default.asp)
+- [Don't Fear the Internet](http://www.dontfeartheinternet.com)
+- [HTML5 Please](http://html5please.com)
+- [Dive Into HTML5](http://diveintohtml5.info)
 
 ## CSS References 
+- [Learn Layout](http://learnlayout.com)
 - [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
 - [Can I still use "px"?](http://vanseodesign.com/css/em-px/)
+- [CSS3 Cheat Sheet](http://websitesetup.org/css3-cheat-sheet/)
+- [Vertical Alignment in CSS](http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/)
+
+## Grid References
+- [CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
+- [Grid Calculator](http://gridcalculator.dk/)
+- [The Infinite Grid](http://alistapart.com/article/the-infinite-grid)
+
+## Flexbox 
+- [Learn Layout: Flexbox](http://learnlayout.com/flexbox.html)
+- [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [A Visual Guide to CSS3 Flexbox Properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
+- [Dive Into Flexbox](https://bocoup.com/weblog/dive-into-flexbox)
 
 ## Typography 
 - [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
