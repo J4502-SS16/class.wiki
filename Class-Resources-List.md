@@ -39,11 +39,13 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Typography 
 - [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
-- [Fonts In Use](http://fontsinuse.com)
+- [Butterick's Practical Typography](http://practicaltypography.com)
 - [Thinking With Type](http://www.thinkingwithtype.com)
 - [Professional Web Typography](https://prowebtype.com)
 - [Type Connection (A Typography Dating Game)](http://www.typeconnection.com/index.php)
 - [Jason Santa Maria at AEA: "On Web Typography"](https://vimeo.com/59237572)
+- [Fonts In Use](http://fontsinuse.com)
+- [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
 
 ## Design Inspiration 
 - [A Single Div](http://a.singlediv.com)
