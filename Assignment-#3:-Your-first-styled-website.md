@@ -17,11 +17,17 @@ First step: make a copy of your first assignment on GitHub. Move the code to a n
 Only change to your content: Add a link to assignment 1.
 
 Style your content using CSS, in an external stylesheet. You must include:
+
 *Positioning: Put your content in two columns (ex: main content and a sidebar). Center your columns in the browser window
+
 *Type: change in type: size, weight, color, alignment. You must use system fonts and define a font stack (see references on delicious to tell what's a web safe font). Define a font style for paragraphs and headings.
+
 *Links: Change the default browser style. Add active, hover, and visited styles.
+
 *Image: remove the border from your linked image (don’t forget this one; it doesn’t show up by default on most Mac browsers).
+
 *Navigation: remove bullets from navigation. Display horizontally.
+
 *Background: Give something on the page a background color or background image
 
 You must validate your HTML and CSS.
