@@ -6,6 +6,7 @@ Here you'll find a list of class resources that will help you through various as
 - [The Slow Web](http://jackcheng.com/the-slow-web)
 - [The Web We Have To Save](https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426#.qwq77canx)
 - [Continuum](https://adactio.com/journal/6692/)
+- [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
 
 ## Design Philosophy
 
