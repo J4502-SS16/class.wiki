@@ -11,7 +11,7 @@
 * [A8: First Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%238:-First-Drafts)
 * [A9: Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)
 * [A10: Second Draft Critique](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)
-* [Final Project](https://github.com/J4502-SS16/class/wiki/Graduate-component)
+* [Final Project](https://github.com/J4502-SS16/class/wiki/Final-Project)
 * [Graduate Component](https://github.com/J4502-SS16/class/wiki/Graduate-component)
 * [Extra credit assignment TBA](#)
 * [Extra credit assignment TBA](#)
