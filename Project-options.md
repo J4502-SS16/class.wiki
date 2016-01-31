@@ -6,7 +6,7 @@
 
 2. Access Missouri
     
-   The contact for the project is Kara Tabor.
+   The Access Missouri Project is funded by the Interdisciplinary Innovations Fund at the University Missouri. It was created by KBIA, Expressive Analytics, and the MU Informatics Institute. Partners include Missouri Digital News, the MU Department of Political Science, the Truman School of Public Affairs and the late David Valentine. Voters, politicians, journalists, and researchers can all benefit from the content available from Access Missouri, which includes learning about your state legislative process; explore interactive timelines of relevant events; review the voting history for a politician or bill; find detailed financial information about campaign committees; and gain perspective through advanced visualizations and graphs. Access Missouri is looking for a more user-friendly design. The team is working on visualizations and integrating more data. The current website is [www.accessmissouri.edu] (http://www.accessmissouri.org/index.php). The contact for the project is Kara Tabor.
 
 3. Tiger Kickoff (Missourian)
     
