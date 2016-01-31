@@ -10,11 +10,11 @@
 
 3. Tiger Kickoff (Missourian)
     
-    The Missourian sports department puts together a football preview section on the Friday before a home football game. The print edition gets a lot of attention from a designated designer and the assistant sports editor. However, the web presence is lacking. The Missourian would like a design to feature this special content on a weekly basis. This would be a subset of the Missourian's main site but can house its own navigation and logo. The contact for the project is Sean Morrison, a sports TA at the Missourian.
+    The Missourian sports department puts together a football preview section on the Friday before a home football game. The print edition gets a lot of attention from a designated designer and the assistant sports editor. However, the web presence is lacking. The Missourian would like a design to feature this special content on a weekly basis. This would be a subset of the Missourian's main site but can house its own navigation and logo. Here is [the e-edition for the section in the fall](http://www.columbiamissourian.com/special/page-c/page_4fe9212e-439f-5c50-b8fc-8b74f35323e3.html). The contact for the project is Sean Morrison, a sports TA at the Missourian.
 
 4. Homecoming (Missourian)
     
-    The Missourian has developed its own special section that publishes in advance of Homecoming. It includes feature stories, some informational graphics and photos. In the fall, the online version was just a pdf. The Missourian would like a home for this that is accessible on all devices. You'll be able to work with content from the last semester to build out the framework for this section. This would be a subset of the Missourian's main site but can house its own navigation and logo. The contact for the project is Jeanne Abbott, Missourian managing editor, and Bryan Chester, director of advertising for the Missourian.
+    The Missourian has developed its own special section that publishes in advance of Homecoming. It includes feature stories, some informational graphics and photos. In the fall, the online version was just a pdf. The Missourian would like a home for this that is accessible on all devices. You'll be able to work with content from the last semester to build out the framework for this section. This would be a subset of the Missourian's main site but can house its own navigation and logo. Here is [the pdf for the 2015 edition] (http://www.bluetoad.com/publication/?m=37132&l=1#{). The contact for the project is Jeanne Abbott, Missourian managing editor, and Bryan Chester, director of advertising for the Missourian.
 
 5. Fangirl
     
