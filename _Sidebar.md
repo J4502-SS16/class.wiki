@@ -21,4 +21,5 @@
 * [Syllabus](https://github.com/J4502-SS16/class/wiki/Syllabus)
 * [Milestones and Due Dates](https://github.com/J4502-SS16/class/wiki/Syllabus#milestones-and-due-dates)
 * [Class resources list](https://github.com/J4502-SS16/class/wiki/Class-Resources-List)
+* [Project options](https://github.com/J4502-SS16/class/wiki/Project-options)
 * [Local dev server](https://github.com/j4502/stewart/wiki/Development-Workflow/_edit)
