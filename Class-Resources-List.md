@@ -17,21 +17,6 @@ Here you'll find a list of class resources that will help you through various as
 - [Discourse in Web Design](http://jasonsantamaria.com/articles/discourse-in-web-design)
 - [How Designers Destroyed the World](https://vimeo.com/68470326)
 
-## Matters of Size
-- [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
-
-## Inadvertent Algorithmic Cruelty
-- [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
-
-## Content Blocking 
-- [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
-- [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
-
-## Bad Computing 
-- [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
-- [Everything Is Broken](https://medium.com/message/everything-is-broken-81e5f33a24e1#.kh2kdh9a9)
-- [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
-
 ##Github References 
 - [Hosting a Website with Github Pages (Treehouse link)](https://teamtreehouse.com/library/hosting-a-website-with-github-pages)
 - [A Guide to Using Github Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/start/)
@@ -72,6 +57,21 @@ Here you'll find a list of class resources that will help you through various as
 - [Jason Santa Maria at AEA: "On Web Typography"](https://vimeo.com/59237572)
 - [Fonts In Use](http://fontsinuse.com)
 - [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
+
+## Matters of Size
+- [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
+
+## Inadvertent Algorithmic Cruelty
+- [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
+
+## Content Blocking 
+- [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
+- [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
+
+## Bad Computing 
+- [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
+- [Everything Is Broken](https://medium.com/message/everything-is-broken-81e5f33a24e1#.kh2kdh9a9)
+- [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
 
 ## Design Inspiration 
 - [A Single Div](http://a.singlediv.com)
