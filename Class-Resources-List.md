@@ -32,6 +32,11 @@ Here you'll find a list of class resources that will help you through various as
 - [Everything Is Broken](https://medium.com/message/everything-is-broken-81e5f33a24e1#.kh2kdh9a9)
 - [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
 
+##Github References 
+- [Hosting a Website with Github Pages (Treehouse link)](https://teamtreehouse.com/library/hosting-a-website-with-github-pages)
+- [A Guide to Using Github Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/start/)
+- [Github Pages (Official Guide)](https://pages.github.com)
+
 ## HTML References 
 - [HTML Tutorial](http://www.w3schools.com/html/default.asp)
 - [HTML tag definitions](http://www.w3schools.com/tags/default.asp)
