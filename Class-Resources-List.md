@@ -25,6 +25,7 @@ Here you'll find a list of class resources that will help you through various as
 ## HTML References 
 - [HTML Tutorial](http://www.w3schools.com/html/default.asp)
 - [HTML tag definitions](http://www.w3schools.com/tags/default.asp)
+- [HTML Validator](https://validator.w3.org)
 - [Don't Fear the Internet](http://www.dontfeartheinternet.com)
 - [Web Platform Docs](http://docs.webplatform.org/wiki/Main_Page)
 - [HTML5 Please](http://html5please.com)
@@ -33,6 +34,7 @@ Here you'll find a list of class resources that will help you through various as
 ## CSS References 
 - [Learn Layout](http://learnlayout.com)
 - [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
+- [CSS Validator](https://jigsaw.w3.org/css-validator/)
 - [Can I still use "px"?](http://vanseodesign.com/css/em-px/)
 - [CSS3 Cheat Sheet](http://websitesetup.org/css3-cheat-sheet/)
 - [Vertical Alignment in CSS](http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/)
