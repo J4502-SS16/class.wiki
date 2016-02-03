@@ -26,6 +26,7 @@ Here you'll find a list of class resources that will help you through various as
 - [HTML Tutorial](http://www.w3schools.com/html/default.asp)
 - [HTML tag definitions](http://www.w3schools.com/tags/default.asp)
 - [Don't Fear the Internet](http://www.dontfeartheinternet.com)
+- [Web Platform Docs](http://docs.webplatform.org/wiki/Main_Page)
 - [HTML5 Please](http://html5please.com)
 - [Dive Into HTML5](http://diveintohtml5.info)
 
