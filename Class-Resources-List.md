@@ -7,6 +7,7 @@ Here you'll find a list of class resources that will help you through various as
 - [The Web We Have To Save](https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426#.qwq77canx)
 - [Continuum](https://adactio.com/journal/6692/)
 - [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
+- [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
 
 ## Design Philosophy
 
