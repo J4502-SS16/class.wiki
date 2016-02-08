@@ -45,6 +45,9 @@ Here you'll find a list of class resources that will help you through various as
 - [Grid Calculator](http://gridcalculator.dk/)
 - [The Infinite Grid](http://alistapart.com/article/the-infinite-grid)
 
+## Image References
+-[Responsive Image Breakpoints Generator](http://www.responsivebreakpoints.com)
+
 ## Flexbox 
 - [Learn Layout: Flexbox](http://learnlayout.com/flexbox.html)
 - [Flexbox Froggy](http://flexboxfroggy.com)
