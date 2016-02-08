@@ -46,7 +46,7 @@ Here you'll find a list of class resources that will help you through various as
 - [The Infinite Grid](http://alistapart.com/article/the-infinite-grid)
 
 ## Image References
--[Responsive Image Breakpoints Generator](http://www.responsivebreakpoints.com)
+- [Responsive Image Breakpoints Generator](http://www.responsivebreakpoints.com)
 
 ## Flexbox 
 - [Learn Layout: Flexbox](http://learnlayout.com/flexbox.html)
