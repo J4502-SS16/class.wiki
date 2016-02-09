@@ -76,7 +76,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--------|--------------------------------------|------|
 |Jan. 21|[Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
 |Feb. 4|[Your first site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Build-Your-First-Website)|25|
-|Feb. 11|[Your first styled site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Your-first-styled-website)|25|
+|Feb. 12|[Your first styled site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Your-first-styled-website)|25|
 |Feb. 19|[Met with group and created #Group-Channel](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
 |Feb. 22|[Usability study](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-User-Testing)|150|
 |Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
