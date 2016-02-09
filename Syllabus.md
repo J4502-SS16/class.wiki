@@ -46,7 +46,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |4|Feb. 8/9|CSS||
 |4|Feb. 10/11|Build your first styled web page!|[Styled site](https://github.com/J4502-SS16/class/wiki/Assignment-%233:-Your-first-styled-website)|
 |5|Feb. 15/16|Begin usability module.||
-|5|Feb. 17/18|Usability|[Meet with group(https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
+|5|Feb. 17/18|Usability|[Meet with group](https://github.com/J4502-SS16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
 |6|Feb. 22/23|Present usability test results|[Usability study presentation](https://github.com/J4502-SS16/class/wiki/Assignment-%235:-Usability-Study)|
 |6|Feb. 24/25|Typography||
 |7|Feb. 29/March 1|Type and grids|[Creative Brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|
