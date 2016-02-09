@@ -18,7 +18,8 @@ Here you'll find a list of class resources that will help you through various as
 - [Discourse in Web Design](http://jasonsantamaria.com/articles/discourse-in-web-design)
 - [How Designers Destroyed the World](https://vimeo.com/68470326)
 
-##Github References 
+##Git and Github References 
+- [Git Tutorials](https://www.atlassian.com/git/tutorials/)
 - [Hosting a Website with Github Pages (Treehouse link)](https://teamtreehouse.com/library/hosting-a-website-with-github-pages)
 - [A Guide to Using Github Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/start/)
 - [Github Pages (Official Guide)](https://pages.github.com)
