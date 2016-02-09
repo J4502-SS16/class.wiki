@@ -4,7 +4,7 @@ This assignment will teach you how to add CSS (the stylesheet language) to your 
 
 ### Due date
 
-This is due by 5 p.m. on Thursday, Feb. 11. 
+This is due by 5 p.m. on Friday, Feb. 12. 
 
 ### Points possible
 
