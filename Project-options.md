@@ -2,7 +2,7 @@
     
     The Sports Journalism Institute is a nine-week training and internship program for college students interested in sports journalism careers. The bootcamp session is held at MU for a week every summer, and the founders of the Institute were recognized with a Missouri Honor Medal in 2015. 
     The organizers want a fresh look for their website. The site is where applications are posted, the classes are named and details about the program are posted. They try to keep the site updated regularly, but it's not always consistent so they want to highlight what's featured on the site and make it easily accessible for applicants and alums of the program. They would also like a way to feature the work of their alums. Current site is [http://sportsjournalisminstitute.org/](http://sportsjournalisminstitute.org/)
-    The contact for the project is Greg Lee with NBA.com. 
+    The contact for the project is Greg Lee (gleejr9472@gmail.com) [mailto:gleejr9472@gmail.com] with NBA.com. 
 
 2. Access Missouri
     
