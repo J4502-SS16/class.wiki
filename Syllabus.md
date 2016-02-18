@@ -181,3 +181,14 @@ The Accrediting Council on Education in Journalism and Mass Communications requi
 * critically evaluate their own work and that of others for accuracy and fairness, clarity, appropriate style and grammatical correctness;
 * apply basic numerical and statistical concepts;
 * apply current tools and technologies appropriate for the communications professions in which they work, and to understand the digital world.
+
+####Class Prerequisites
+
+You need to have taken at least one of these classes, or receive consent from the instructor:
+* 4802 (Fundamentals of Convergence)	
+* 4226 (Strategic Design)
+* 4508 (Infographics)	
+* 4406 (News Editing)
+* 4506 (Magazine Design)	
+* 4300 (Broadcast 1)
+* 4560 (Staff Photojournalism)
