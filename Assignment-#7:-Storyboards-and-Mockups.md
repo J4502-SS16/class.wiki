@@ -2,10 +2,10 @@
 
 This assignment will move you closer to your first draft of your site, as you'll use your creative brief as direction to create a comprehensive set of storyboards and designed mockups for your site. 
 
-Note that you have two grades for this assignment: one (80 points) for turning it in; one (25 points) for meeting with Rob and Elizabeth to go over your storyboards. 
+Note that you have two grades for this assignment: one (80 points) for turning it in; one (25 points) for meeting with Rob and Elizabeth to go over your storyboards (week of March 7). 
 
 ### Due date
-This assignment is due by 5 p.m. on March 4. 
+UPDATED: This assignment is due by 5 p.m. on March 6. 
 
 ### Points possible 
 
