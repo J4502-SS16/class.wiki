@@ -1,6 +1,6 @@
 ## Overview
 
-This assignment will move you closer to your first draft of your site, as you'll use your creative brief as direction to create a comprehensive set of storyboards and designed mockups for your site. 
+This assignment will move you closer to your first draft of your site, as you'll use your creative brief as direction to create a comprehensive set of storyboards and designed mockups for your site. These should cover both mobile (phone) and desktop designs. 
 
 Note that you have two grades for this assignment: one (80 points) for turning it in; one (25 points) for meeting with Rob and Elizabeth to go over your storyboards (week of March 7). 
 
@@ -31,6 +31,7 @@ On letter-sized paper, print out/scan/generate:
 2. Your wireframe sketches. These need to be annotated, so I can tell what's going on each page. Draw the furniture of the page, indicating what elements go where. You're making a road map, so they should be something an outsider can follow. You must have a sketch for every page in your site. Label these with the same numbers you used in your site map, so I can see how this fits into the overall site.
 3. Your designed mockups. You should have at least two (a home page and at least one interior page) that are fully designed and show attention paid to the colors, the images, the display type. Think about the tone you're trying to convey. 
 4. Include a one-page statement (seriously, one page max) telling us why you chose to tell the story the way you did. What did you highlight and why? What extra information did you include? What influenced your design decisions? 
+5. Make sure you have included both phone-sized storyboards and mockups (don't worry about the exact size of the phone, just something that's phone-sized) and traditional desktop sized storyboards. You can find all sorts of sketch templates [at sites such as this one](http://www.interfacesketch.com). 
 
 **In your statement, you must include the one-sentence mission of your site (this should answer “ What story are you trying to tell?”)**
 
