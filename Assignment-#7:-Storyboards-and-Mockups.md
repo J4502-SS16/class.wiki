@@ -38,6 +38,8 @@ On letter-sized paper, print out/scan/generate:
 * Must be named in this format: "group-name-A7.pdf", where group-name is your group's name.
 
 * Upload the PDF to Slack and @ Elizabeth and Rob. We will :+1: you to tell you we got it. 
+
+* If you're not comfortable with sketching on paper, you can use a sketching app like [Draw.io](https://www.draw.io). 
  
 ### Grading
 * 10 POINTS: Can I tell from the intro page what the package is about? Do I want to read it?
