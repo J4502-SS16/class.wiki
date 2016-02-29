@@ -107,6 +107,10 @@ Here you'll find a list of class resources that will help you through various as
 - [UI Names](http://uinames.com/)
 - [UI Faces](http://uifaces.com/)
 
+## Storyboard Resources 
+- [Interface Sketch Templates](http://www.interfacesketch.com)
+- [Draw.io sketching website](https://www.draw.io)
+
 ## One-Liners
 
 - [If someone from the 1950s suddenly appeared today, what would be the most difficult thing to explain to them about life today?](http://www.themachinestarts.com/article_images/redditq.jpg)
