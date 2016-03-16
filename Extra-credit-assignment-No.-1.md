@@ -6,10 +6,10 @@ We ask that you critique and compare the way two sites use design to tell the st
 
 For your critique, we'd like you to write a post on Medium (if you're comfortable) or in a private Gist on Github sharing your thoughts about how design explains the Missouri primary. 
 
-tl;dr:
+##tl;dr:
 
 Extra credit. Write about the prompt above on Medium or in a private Gist; send the link to Elizabeth and Rob on Slack. Due by 11:59 p.m. Sunday, March 20. Worth 20 points, 2% of your grade
 
-Note:
+##Note:
 
 Word Docs will not be accepted.
