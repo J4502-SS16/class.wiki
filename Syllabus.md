@@ -58,14 +58,14 @@ We'll be using Slack to facilitate communication about the class, but important 
 |10|March 21/22|CSS3||
 |10|March 23/24|CSS3||
 |Break|March 28-31|Spring Break! No class. Throw a party. :surfer: |
-|11|April 4/5|JavaScript||
-|11|April 6/7|jQuery||
-|12|April 11/12|Responsive design/media queries||
-|12|April 13/14|Responsive design/media queries||
-|13|April 18/19|Present second drafts|[Second drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|
-|13|April 20/21|Finish second drafts.|[Second draft critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|
-|14|April 25/26|Data visualization and graphing||
-|14|April 27/28|Data visualization and mapping||
+|11|April 4/5|Responsive design/media queries||
+|11|April 6/7|Responsive design/media queries||
+|12|April 11/12|Javascript||
+|12|April 13/14|jQuery||
+|13|April 18/19|Work day for second drafts|
+|13|April 20/21|Present second drafts.|[Second drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|
+|14|April 25/26|Data visualization and mapping||[Second draft critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|
+|14|April 27/28|New tools from Google news||
 |15|May 2/3|Final questions and wrapups||
 |15|May 4/5|Final questions and wrapups||
 |Finals|12:30-2:30 p.m., Monday, May 9.|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/J4502-SS16/class/wiki/Final-Project)|
@@ -82,8 +82,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Feb. 29|[Creative brief](https://github.com/J4502-SS16/class/wiki/Assignment-%236:-Creative-Brief-and-Style-Guide)|50|
 |March 4|[Storyboards and Mockups](https://github.com/J4502-SS16/class/wiki/Assignment-%237:-Storyboards-and-Mockups)|105|
 |March 15|[First Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%238:-First-Drafts)|100|
-|April 18|[Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|100|
-|April 21|[Second Draft Critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|25|
+|April 20|[Second Drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|100|
+|April 25|[Second Draft Critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|25|
 |May 9|[Final Project Presentation](https://github.com/J4502-SS16/class/wiki/Final-Project)|300|
 |May 9|[Participation](https://github.com/J4502-SS16/class/wiki/Assignment-%230:-Participation)|100|
 
