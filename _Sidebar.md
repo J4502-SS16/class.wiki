@@ -15,6 +15,7 @@
 * [Graduate Component](https://github.com/J4502-SS16/class/wiki/Graduate-component)
 * [Extra credit assignment No. 1](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-No.-1)
 * [Extra credit assignment No. 2](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-no.-2)
+* [Extra credit assignment No. 3](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-no.-3)
 
 ***
 ### Resources
