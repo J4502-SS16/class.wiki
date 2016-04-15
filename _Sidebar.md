@@ -14,7 +14,7 @@
 * [Final Project](https://github.com/J4502-SS16/class/wiki/Final-Project)
 * [Graduate Component](https://github.com/J4502-SS16/class/wiki/Graduate-component)
 * [Extra credit assignment No. 1](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-No.-1)
-* [Extra credit assignment TBA](#)
+* [Extra credit assignment No. 2](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-no.-2)
 
 ***
 ### Resources
