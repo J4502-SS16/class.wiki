@@ -64,8 +64,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |12|April 13/14|jQuery||
 |13|April 18/19|Work day for second drafts|
 |13|April 20/21|Present second drafts.|[Second drafts](https://github.com/J4502-SS16/class/wiki/Assignment-%239:-Second-Drafts)|
-|14|April 25/26|Data visualization and mapping||[Second draft critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|
-|14|April 27/28|New tools from Google news||
+|14|April 25/26|Panel of journalists/alums||[Second draft critiques](https://github.com/J4502-SS16/class/wiki/Assignment-%2310:-Second-Draft-Critique)|
+|14|April 27/28|Data, mapping, new tools from Google news||
 |15|May 2/3|Final questions and wrapups||
 |15|May 4/5|Final questions and wrapups||
 |Finals|12:30-2:30 p.m., Monday, May 9.|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/J4502-SS16/class/wiki/Final-Project)|
