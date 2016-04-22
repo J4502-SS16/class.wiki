@@ -18,6 +18,10 @@ This is the final version of your project, so it should include all the types of
 
 Your finished site, published on Github Pages. Your whole group will present the site to the classes. 
 
+### The presentation
+
+For your presentation, think about where you started — defining your audience and goals for the site. We'll have people from outside the classes at the presentations, so present with that in mind. It is more formal than the class presentations where you've just shown your site. We'll want you to show both versions of your site (mobile and desktop), but we will also want to understand the context, the content, the design philosophy and final execution of your work. You can use a Power Point/Keynote/Google slides in addition to your site.
+
 ## Requirements:
 
 * All positioning and styling are to be done in one external css file, not in the html. Tables should be used only if you have an actual table, not for layout. Make sure every page has a title.
