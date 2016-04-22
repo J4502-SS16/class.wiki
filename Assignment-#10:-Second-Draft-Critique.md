@@ -49,9 +49,9 @@ Don't:
 
 ### Turning it in
 
-Write your critique on [Medium](https://medium.com), and include screenshots of your process. Be sure to include the URL of the project you tested. If you have other suggested sites to look at, or solutions to try, include those as well. 
+Write your critique on [Medium](https://medium.com), or your personal blog if you have one, and include screenshots of your process. Be sure to include the URL of the project you tested. If you have other suggested sites to look at, or solutions to try, include those as well. 
 
-Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
+Send your link to Elizabeth and Rob via DM on Slack.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
