@@ -1,5 +1,10 @@
 Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated. 
 
+## Google Maps API and tutorial information 
+
+- [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
+- [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
+
 ## Web Philosophy
 
 - [A Dao of Web Design](http://alistapart.com/article/dao)
