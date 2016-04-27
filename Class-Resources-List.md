@@ -4,6 +4,8 @@ Here you'll find a list of class resources that will help you through various as
 
 - [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
 - [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
+- [Streetview Embed](http://streetview-embed.appspot.com)
+- [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
 
 ## Web Philosophy
 
