@@ -2,10 +2,12 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Google Maps API and tutorial information 
 
-- [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
-- [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
-- [Streetview Embed](http://streetview-embed.appspot.com)
-- [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
+* [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
+* [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
+* [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
+* [Google Street View resources](https://www.google.com/maps/streetview/)
+* [Streetview Embed](http://streetview-embed.appspot.com)
+* [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
 
 ## Web Philosophy
 
