@@ -1,5 +1,3 @@
-##One last assignment for you! 
-
 As the semester draws to a close, we ask that you take a few minutes and evaluate your performance in the class group, as well as the performance of others in your class group. We'll take this feedback into account when assigning your grade for the final -- keep in mind that your 300-point final grade is split evenly between a group grade and an individual grade. 
 
 ###Why do you need these evaluations?
