@@ -1,14 +1,5 @@
 Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated. 
 
-## Google Maps API and tutorial information 
-
-* [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
-* [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
-* [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
-* [Google Street View resources](https://www.google.com/maps/streetview/)
-* [Streetview Embed](http://streetview-embed.appspot.com)
-* [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
-
 ## Web Philosophy
 
 - [A Dao of Web Design](http://alistapart.com/article/dao)
@@ -100,6 +91,15 @@ Here you'll find a list of class resources that will help you through various as
 - [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
 
+## Google Maps API and tutorial information 
+
+* [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
+* [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
+* [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
+* [Google Street View resources](https://www.google.com/maps/streetview/)
+* [Streetview Embed](http://streetview-embed.appspot.com)
+* [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
+
 ## The Creative Process
 - [McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
 
@@ -114,7 +114,6 @@ Here you'll find a list of class resources that will help you through various as
 - [Twitter](https://about.twitter.com/company/brand-assets)
 
 ## Creative Brief Resources:
-
 - [UI Names](http://uinames.com/)
 - [UI Faces](http://uifaces.com/)
 
