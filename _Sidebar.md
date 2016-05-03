@@ -16,6 +16,8 @@
 * [Extra credit assignment No. 1](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-No.-1)
 * [Extra credit assignment No. 2](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-no.-2)
 * [Extra credit assignment No. 3](https://github.com/J4502-SS16/class/wiki/Extra-credit-assignment-no.-3)
+* [Self and group evaluation](https://github.com/J4502-SS16/class/wiki/Self-evaluation-and-group-evaluation)
+* [Final presentation instructions](https://github.com/J4502-SS16/class/wiki/Final-Presentation-Instructions)
 
 ***
 ### Resources
