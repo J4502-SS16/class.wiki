@@ -1,6 +1,6 @@
 A few things to consider before our final presentations, which will start *promptly* at 12:30 on Monday, May 9: 
 
-###Resolve Merge Conflicts
+###Resolve merge conflicts
 
 Be very wary of merge conflicts. After merging, I'd recommend checking out the gh-pages branch and searching all files in Atom for <<<<<. You’ll need to resolve any merge conflicts so that your pages will show up properly.
 
