@@ -16,7 +16,7 @@ Next, pull up the pages on your phone. Go through every single page. Tap around,
 
 Walk through your presentation with your group. You've worked hard all semester; your project deserves to be shown off. Go over who will explain what. Don't blow it by “winging it.” 
 
-You are quite welcome to use a slideshow or something similar to illustrate your design thinking. Remember that clients will be in the room, so you should consider showing your work to them. 
+You are quite welcome to use a slideshow or something similar to illustrate your design thinking. Remember that clients will be in the room, so you should consider showing your working process to them. 
 
 You are welcome to use screenshots of versions of your site to illustrate how your design thinking has changed (pro tip: use an old version from Github to show how it looked, if you didn’t keep screenshots). 
 
