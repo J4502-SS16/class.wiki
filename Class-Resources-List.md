@@ -9,6 +9,11 @@ Here you'll find a list of class resources that will help you through various as
 - [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
 
+## Designing With Kindness
+- [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
+- [Well, That Escalated Quickly](http://meyerweb.com/eric/thoughts/2014/12/27/well-that-escalated-quickly/)
+- [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
+
 ## Design Philosophy
 
 - [Style Versus Design](https://web.archive.org/web/20110330203746/http://www.adobe.com/designcenter/dialogbox/stylevsdesign/)
@@ -70,11 +75,6 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Matters of Size
 - [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
-
-## Designing With Kindness
-- [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
-- [Well, That Escalated Quickly](http://meyerweb.com/eric/thoughts/2014/12/27/well-that-escalated-quickly/)
-- [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
 
 ## Content Blocking 
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
