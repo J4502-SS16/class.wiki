@@ -40,15 +40,15 @@ Second pro tip: Consider using something a bit more human readable, such as a bi
 
 Each group will get 20 minutes to present, with about 5 minutes of setup time in between. This is the order of the presentations; it was chosen based on when clients will be able to attend. 
 
-1) Access Missouri
+1) Access Missouri 12:30-12:50
 
-2) Fangirl 
+2) Fangirl 12:55-1:15
 
-3) Tiger Kickoff 
+3) Tiger Kickoff 1:20-1:40 
 
-4) Homecoming 
+4) Homecoming 1:45-2:05 
 
-5) SJI 
+5) SJI 2:10-2:30 
 
 ###Final instructions
 
