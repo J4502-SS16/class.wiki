@@ -111,6 +111,23 @@ Attendance is required. You are allowed to miss 2 class periods before it starts
 
 Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
 
+#### Grading Policy for Undergraduate and Graduate Students 
+
+The following grading system will be used for both undergraduates and grad students. That is, graduate students will have +/- grading. 
+
+* 93-100 A 
+* 90-92 A- 
+* 88-89 B+ 
+* 82-87 B 
+* 80-81 B- 
+* 78-79 C+ 
+* 72-77 C 
+* 70-71 C- 
+* 68-69 D+
+* 62-67 D
+* 60-61 D-
+* 59 and below, F.
+
 #### Classroom technology
 Our class is held in a computer lab, and you are welcome to bring your laptop to class. We will be using computers to work through examples and teach coding. In addition we realize technology can help you follow discussions. You may take notes on my computer, tweet observations of what people around me are saying, save bookmarks to links mentioned and look up answers to questions raised. That’s fine during most of our classes. But if we sense that you’re routinely distracted from what’s going on in class, we’ll call you on it.
 
